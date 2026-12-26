@@ -1,0 +1,64 @@
+{
+  "schema": "chi-bench/submission/v1",
+  "submission": {
+    "id": "hg-chi-pa-t034-partial-003",
+    "team": "HG-Market-System",
+    "contact": "https://github.com/hgreco85",
+    "agent": "hg-closure-codex",
+    "model": "openai/gpt-6.1-sol",
+    "notes": "WIP partial evidence checkpoint: 1/25 Provider tasks, 1/75 overall. 1/1 valid deterministic pass, not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth, actual incremental API USD 0; configured Anthropic judge was not invoked on this non-submit-path task.",
+    "submitted_at": "2026-12-26T19:39:26Z"
+  },
+  "dataset": {
+    "version": "chi-bench-v1.0.0",
+    "content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+    "domains": [
+      "pa_provider"
+    ],
+    "name": "chi-bench"
+  },
+  "results": {
+    "overall": {
+      "n_trials": 1,
+      "n_tasks": 1,
+      "pass_at_1": 1.0,
+      "mean_cost_usd": 0.0,
+      "mean_walltime_s": 166.677511
+    },
+    "per_domain": {
+      "pa_provider": {
+        "n_trials": 1,
+        "n_tasks": 1,
+        "pass_at_1": 1.0,
+        "mean_cost_usd": 0.0,
+        "mean_walltime_s": 166.677511
+      }
+    },
+    "mean_cost_usd": 0.0,
+    "mean_walltime_s": 166.677511
+  },
+  "provenance": {
+    "chi_bench_git_sha": null,
+    "image_digest": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
+    "judge_model": "claude-opus-4-7",
+    "harness_version": "1.1.0",
+    "launch_id": "pa_t034_live_20261226_003",
+    "task_id": "pa_t034_t034_o002_p01_new_referral_provider",
+    "partial_coverage": {
+      "pa_provider": "1/25",
+      "overall": "1/75"
+    },
+    "server_image": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
+    "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
+    "dataset_content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+    "agent_provider": "chatgpt_oauth_included",
+    "judge_invoked": false,
+    "judge_skip_reason": "contract_v5 explicit non-submit provider action is deterministic per task_runtime.py:931-952",
+    "cost_basis": "Actual incremental API cost: agent USD 0 on included subscription, judge not invoked; estimated list-price equivalent USD 0.4088249 is not API billed.",
+    "runtime_patch_sha256": "27368488196f2e2a9d3b9c22e4f3b534f6d1b04ebfd2cd15f856b9f4b336a074",
+    "snapshot_sha256": "6ee50060ff6648c8e778a176cceb23835b9663b77d4351f09bf477f15fc32ed7",
+    "public_evidence_note": "Official leaderboard exact four-file trial contract; private validity.json retained. Only three result.json host path fields made portable, all scores/agent trajectory/scorecard/reward unchanged.",
+    "original_result_sha256": "c1889ea42633a7d5a7326e372e8f7d80b9b7ce123c77c22f372d6446f5056358",
+    "public_result_sha256": "1c99cb3e1422a6f05bf41278ec6a7b3edd922d55f712ef9a64760317dd20e158"
+  }
+}

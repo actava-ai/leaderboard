@@ -1,0 +1,25 @@
+schema: chi-bench/submission/v1
+submission:
+  id: hg-chi-pa-t034-partial-003
+  team: HG-Market-System
+  contact: https://github.com/hgreco85
+  agent: hg-closure-codex
+  model: openai/gpt-6.1-sol
+  notes: 'WIP partial evidence checkpoint: 1/25 Provider tasks, 1/75 overall. 1/1
+    valid deterministic pass, not a complete benchmark or leaderboard ranking claim;
+    please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH
+    via included OAuth, actual incremental API USD 0; configured Anthropic judge was
+    not invoked on this non-submit-path task.'
+run:
+  environment: docker
+  n_attempts: 1
+  concurrency: 1
+  max_retries: 0
+dataset:
+  version: chi-bench-v1.0.0
+  content_sha256: c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a
+  domains:
+  - pa_provider
+paths:
+  data_root: data
+  output_root: logs/submissions/hg-chi-pa-t034-partial-003
