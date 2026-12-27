@@ -1,8 +1,8 @@
 # HG-Market-System | CHI-Bench WIP partial evidence
 
-**Coverage 24/75 overall (22/25 Provider, 2/25 UM); 11 PASS, 13 FAIL; overall pass@1 = 0.458333, mean fractional = 0.794968.** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
+**Coverage 27/75 overall (22/25 Provider, 5/25 UM); 13 PASS, 14 FAIL; overall pass@1 = 0.481481, mean fractional = 0.816268.** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
 
-## Included valid live trials (24 × exact 4-file contract)
+## Included valid live trials (27 × exact 4-file contract)
 | Domain | Task | Launch | Server image | Binary | Fractional | Checks | Judge |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | `pa_provider` | `pa_t034_t034_o002_p01_new_referral_provider` | `003` | `926a8838…` | `1.0` | `1.0000` | `11/11` | No (USD 0) |
@@ -29,6 +29,9 @@
 | `pa_provider` | `pa_t023_t023_o003_p01_new_referral_provider` | `028` | `04e169c1…` | `0.0` | `0.8571` | `12/14` | Yes (1 Opus 4.7, 93.29s, aggregate USD 4.05 @09:59Z) |
 | `pa_um` | `pa_t008_t008_o002_p01_mdreview_payer` | `UM-001` | `522587dd…` | `1.0` | `1.0000` | `13/13` | Yes (1 Opus 4.7, 50.77s, USD null — pending console) |
 | `pa_um` | `pa_t012_t012_o001_p01_triage_payer` | `UM-003` | `522587dd…` | `1.0` | `1.0000` | `21/21` | No (USD 0) |
+| `pa_um` | `pa_t013_t013_o002_p01_nurse_review_payer` | `UM-004` | `99bc0cb7…` | `1.0` | `1.0000` | `31/31` | Yes (1 Opus 4.7, 84.16s, USD null — pending console) |
+| `pa_um` | `pa_t017_t017_o001_p01_mdreview_payer` | `UM-005` | `99bc0cb7…` | `0.0` | `0.9600` | `24/25` | Yes (1 Opus 4.7, 70.16s, USD null — pending console) |
+| `pa_um` | `pa_t018_t018_o001_p01_mdreview_payer` | `UM-006` | `99bc0cb7…` | `1.0` | `1.0000` | `36/36` | Yes (1 Opus 4.7, 120.89s, USD null — pending console) |
 
 ## Excluded private runs (not in `trials/`)
 - `pa_t008_live_20261226_009` (`pa_provider` `pa_t008`): offline deterministic re-score valid FAIL (`0.0`, `1/11`, `0` judge calls).
@@ -37,6 +40,6 @@
 - `um_t011_live_20261227_002` (`pa_um` `pa_t011`): healthy MCP session, upstream `save_auth_header` explicit `None` bug (`member_eligibility_verified`) caused HTTP 400 on `/export` (`0` judge calls / USD 0.00).
 
 ## Cost & privacy
-- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 24 valid trials: USD 9.137022, not billed).
-- **Judge (`claude-opus-4-7`):** console aggregate **USD 4.05** as of 09:59 UTC (balance **USD 5.08**, auto-recharge OFF; `UM-001` pending detail in console; **`UM-003` invoked 0 judge calls / USD 0.00**).
+- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 27 valid trials: USD 10.368043, not billed).
+- **Judge (`claude-opus-4-7`):** console aggregate **USD 4.05** as of 09:59 UTC (balance **USD 5.08**, auto-recharge OFF); **`UM-001`, `UM-004`, `UM-005`, `UM-006`** pending detail in console; **`UM-003` invoked 0 judge calls / USD 0.00**.
 - Portable relative paths only in `result.json`; `validity.json` and raw verifier contexts retained privately.

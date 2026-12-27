@@ -1,4 +1,4 @@
 benchmark,dataset_version,submission_id,team,agent,model,domain,pass_at_1,n_trials,n_tasks,mean_cost_usd,mean_walltime_s,submitted_at
-chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,overall,0.458333,24,24,0.0,154.85119,2026-12-27T10:46:21Z
-chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,pa_provider,0.409091,22,22,0.0,155.787462,2026-12-27T10:46:21Z
-chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,pa_um,1.0,2,2,0.0,144.552192,2026-12-27T10:46:21Z
+chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,overall,0.481481,27,27,0.0,160.420939,2026-12-27T11:13:25Z
+chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,pa_provider,0.409091,22,22,0.0,155.787462,2026-12-27T11:13:25Z
+chi-bench,chi-bench-v1.0.0,hg-chi-pa-t034-partial-003,HG-Market-System,hg-closure-codex,openai/gpt-6.1-sol,pa_um,0.8,5,5,0.0,180.808237,2026-12-27T11:13:25Z
