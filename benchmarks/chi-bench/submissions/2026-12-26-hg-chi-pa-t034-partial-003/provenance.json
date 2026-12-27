@@ -3,13 +3,13 @@
   "image_digest": "sha256:522587dd8c2551dfcb0198fbb93264e6de2339a13ef2eeb901346d701228d6de",
   "judge_model": "claude-opus-4-7",
   "harness_version": "1.1.0",
-  "schema": "hg-chi-pr39-um-batch1-pin-fix-provenance-v1",
+  "schema": "hg-chi-pr39-um-batch1-resume-003-provenance-v1",
   "submission_id": "hg-chi-pa-t034-partial-003",
-  "generated_at_utc": "2026-12-27T10:33:55Z",
+  "generated_at_utc": "2026-12-27T10:46:21Z",
   "partial_coverage": {
     "pa_provider": "22/25",
-    "pa_um": "1/25",
-    "overall": "23/75"
+    "pa_um": "2/25",
+    "overall": "24/75"
   },
   "per_domain_dataset_content_sha256": {
     "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
@@ -17,12 +17,11 @@
   },
   "combined_dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
   "reconciled_prior_anthropic_billing": {
-    "pa_t012_live_20261226_008": 0.7,
-    "batch4_022_to_026_5_calls_usd": 2.43,
-    "opus_4_7_prior_accumulated_usd": 3.13,
+    "opus_4_7_console_aggregate_at_0959_utc_usd": 4.05,
     "separate_haiku_validation_usd": 0.01,
-    "pre_028_balance_usd": 6.54,
-    "auto_top_up_enabled": false
+    "console_balance_usd": 5.08,
+    "auto_top_up_enabled": false,
+    "note": "Aggregate USD 4.05 at 09:59 UTC predates UM-001 (um_t008_live_20261227_001); UM-003 (um_t012_live_20261227_003) invoked 0 judge calls (USD 0.00)."
   },
   "published_live_trials": [
     {
@@ -502,6 +501,32 @@
       "public_result_sha256": "137f87a7c64afaf5d0416456d6c4c5d714869301fdcbb7b505b4916d96285a14",
       "public_trajectory_zst_sha256": "f89e97792ae20c5d7526b440de0a7798485e6162a997e4e0f07230a6ffc4377a",
       "harbor_list_price_equivalent_usd": 0.4210115
+    },
+    {
+      "domain": "pa_um",
+      "launch_id": "um_t012_live_20261227_003",
+      "task_id": "pa_t012_t012_o001_p01_triage_payer",
+      "static_case_id": "CASE-E33A4F82",
+      "trial_name": "pa_t012_t012_o001_p01_triage_pay__VQHjUuC",
+      "server_image": "sha256:522587dd8c2551dfcb0198fbb93264e6de2339a13ef2eeb901346d701228d6de",
+      "binary_reward": 1.0,
+      "fractional_reward": 1.0,
+      "passed_checks": 21,
+      "total_checks": 21,
+      "walltime_s": 92.261662,
+      "judge_invoked": false,
+      "judge_calls": 0,
+      "judge_duration_s": null,
+      "judge_total_rubrics": null,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": 0.0,
+      "judge_cost_reconciliation_status": "not_invoked",
+      "used_marker_sha256": null,
+      "snapshot_sha256": "c9af0942cdf61ca37667f3540f25c54be93c99fbb1dcae6e8c0302a0766cfda7",
+      "original_result_sha256": "06207571cf14b0c4a72f774aec12bc81c819c0875b06e603cd92e8683bf61618",
+      "public_result_sha256": "370a9e9092b140d7a72698ba73553edaaae5abf387a2fedce68d2f93dc2014d6",
+      "public_trajectory_zst_sha256": "19057eab6ea6d7ed7760a2196908d474b409ed1cda8af52183135d6fe5abb2d6",
+      "harbor_list_price_equivalent_usd": 0.25926119999999997
     }
   ],
   "excluded_private_rescore_pending_protocol": {
@@ -549,11 +574,9 @@
     "judge_api_cost_usd": 0.0,
     "agent_api_cost_usd": 0.0,
     "agent_harbor_list_price_equiv_usd": 0.30856249999999996,
-    "note": "MCP session healthy (all /mcp calls HTTP 200/202, clean DELETE /mcp 200); /export returned HTTP 400 Bad Request inside begin_verification(). Batch halted fail-closed; um_t012_live_20261227_003 remains unlaunched."
+    "note": "MCP session healthy (all /mcp calls HTTP 200/202, clean DELETE /mcp 200); /export returned HTTP 400 Bad Request inside begin_verification(). Batch halted fail-closed; um_t012_live_20261227_003 remains unlaunched.",
+    "diagnosis": "UPSTREAM_INTAKE_SAVE_AUTH_HEADER_EXPLICIT_NONE_BUG_NOT_GENERAL_RUNTIME_FAILURE"
   },
-  "unlaunched_after_halt": [
-    "um_t012_live_20261227_003"
-  ],
   "prior_infra_attempts_without_valid_score": [
     "pa_t034_live_20261226_001 (codex-code-mode-host missing)",
     "pa_t034_live_20261226_002 (post-stop snapshot unrecoverable)",
