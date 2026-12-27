@@ -5,17 +5,19 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 17/25 Provider tasks, 17/75 overall (9
-    PASS, 8 FAIL; pass@1=0.529412, mean fractional=0.744118). Not a complete benchmark
+  notes: 'WIP partial evidence checkpoint: 21/25 Provider tasks, 21/75 overall (9
+    PASS, 12 FAIL; pass@1=0.428571, mean fractional=0.772481). Not a complete benchmark
     or leaderboard ranking claim; please keep unmerged pending expansion or maintainer
     guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price
-    equiv USD 6.264238 not billed). Anthropic claude-opus-4-7 judge was NOT invoked
-    on 16/17 published trials (USD 0.00) and invoked EXACTLY ONCE on t012 (39.12s,
-    billed USD not emitted by upstream judge; pending Anthropic console reconciliation).
-    One additional run, pa_t008_live_20261226_009 (pa_t008), completed agent execution
-    and was scored offline via the unmodified official deterministic verifier as valid
-    FAIL (0.0, 1/11); retained privately and excluded from trials/ pending official
-    confirmation on offline re-score attribution.'
+    equiv USD 8.054562 not billed). Anthropic claude-opus-4-7 judge was NOT invoked
+    on 16/21 published trials (USD 0.00), invoked ONCE on 008 (pa_t012, 39.12s, reconciled
+    Anthropic billed USD 0.70; separate Haiku validation ~$0.01), and invoked ONCE
+    on each of 4 new Batch 4 valid trials (022, 023, 024, 025; billed USD null, pending
+    Anthropic console reconciliation). Excluded private runs (not in trials/): (1)
+    pa_t008_live_20261226_009 (pa_t008) offline deterministic re-score valid FAIL
+    (0.0, 1/11) pending protocol acceptance; (2) pa_t019_live_20261226_026 (pa_t019)
+    halted on ChatGPT OAuth usage limit (NonZeroAgentExitCodeError, invalid, 1 judge
+    call, billed USD null, pending reconciliation).'
 run:
   environment: docker
   n_attempts: 1

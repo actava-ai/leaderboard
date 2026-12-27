@@ -6,8 +6,8 @@
     "contact": "https://github.com/hgreco85",
     "agent": "hg-closure-codex",
     "model": "openai/gpt-6.1-sol",
-    "notes": "WIP partial evidence checkpoint: 17/25 Provider tasks, 17/75 overall (9 PASS, 8 FAIL; pass@1=0.529412, mean fractional=0.744118). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 6.264238 not billed). Anthropic claude-opus-4-7 judge was NOT invoked on 16/17 published trials (USD 0.00) and invoked EXACTLY ONCE on t012 (39.12s, billed USD not emitted by upstream judge; pending Anthropic console reconciliation). One additional run, pa_t008_live_20261226_009 (pa_t008), completed agent execution and was scored offline via the unmodified official deterministic verifier as valid FAIL (0.0, 1/11); retained privately and excluded from trials/ pending official confirmation on offline re-score attribution.",
-    "submitted_at": "2026-12-27T02:05:32Z"
+    "notes": "WIP partial evidence checkpoint: 21/25 Provider tasks, 21/75 overall (9 PASS, 12 FAIL; pass@1=0.428571, mean fractional=0.772481). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 8.054562 not billed). Anthropic claude-opus-4-7 judge was NOT invoked on 16/21 published trials (USD 0.00), invoked ONCE on 008 (pa_t012, 39.12s, reconciled Anthropic billed USD 0.70; separate Haiku validation ~$0.01), and invoked ONCE on each of 4 new Batch 4 valid trials (022, 023, 024, 025; billed USD null, pending Anthropic console reconciliation). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_t008) offline deterministic re-score valid FAIL (0.0, 1/11) pending protocol acceptance; (2) pa_t019_live_20261226_026 (pa_t019) halted on ChatGPT OAuth usage limit (NonZeroAgentExitCodeError, invalid, 1 judge call, billed USD null, pending reconciliation).",
+    "submitted_at": "2026-12-27T03:19:33Z"
   },
   "dataset": {
     "version": "chi-bench-v1.0.0",
@@ -19,48 +19,53 @@
   },
   "results": {
     "overall": {
-      "n_trials": 17,
-      "n_tasks": 17,
-      "pass_at_1": 0.529412,
+      "n_trials": 21,
+      "n_tasks": 21,
+      "pass_at_1": 0.428571,
       "mean_cost_usd": 0.0,
-      "mean_walltime_s": 151.408338
+      "mean_walltime_s": 155.649646
     },
     "per_domain": {
       "pa_provider": {
-        "n_trials": 17,
-        "n_tasks": 17,
-        "pass_at_1": 0.529412,
+        "n_trials": 21,
+        "n_tasks": 21,
+        "pass_at_1": 0.428571,
         "mean_cost_usd": 0.0,
-        "mean_walltime_s": 151.408338
+        "mean_walltime_s": 155.649646
       }
     },
     "mean_cost_usd": 0.0,
-    "mean_walltime_s": 151.408338
+    "mean_walltime_s": 155.649646
   },
   "provenance": {
     "chi_bench_git_sha": null,
-    "image_digest": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
+    "image_digest": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
     "judge_model": "claude-opus-4-7",
     "harness_version": "1.1.0",
     "partial_coverage": {
-      "pa_provider": "17/25",
-      "overall": "17/75"
+      "pa_provider": "21/25",
+      "overall": "21/75"
     },
-    "mean_fractional_reward": 0.744118,
+    "mean_fractional_reward": 0.772481,
     "server_images_used": {
       "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
       "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
       "pa_t012_008": "sha256:557e189ca17a98adc1792d388cd109cf5d0df03fe55c2d614040b55a9d982c6b",
-      "batch3_010_to_021": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230"
+      "batch3_010_to_021": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
+      "batch4_022_to_025": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093"
     },
     "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
     "dataset_content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
     "agent_provider": "chatgpt_oauth_included",
-    "judge_calls_total": 1,
+    "judge_calls_total": 5,
     "judge_invoked_trials": [
-      "pa_t012_t012_o001_p01_new_referral_provider"
+      "pa_t012_t012_o001_p01_new_referral_provider",
+      "pa_t013_t013_o002_p01_new_referral_provider",
+      "pa_t014_t014_o001_p01_new_referral_provider",
+      "pa_t017_t017_o001_p01_new_referral_provider",
+      "pa_t018_t018_o001_p01_new_referral_provider"
     ],
-    "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 6.264238 not billed) + 0 judge calls on 16/17 trials. Single claude-opus-4-7 judge call on t012 (39.12s) unmetered by upstream WorkspaceJudge, pending Anthropic billing reconciliation.",
+    "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 8.054562 not billed) + 0 judge calls on 16/21 trials. Reconciled Anthropic billing for 008 (pa_t012): USD 0.70 (Haiku validation ~$0.01 separate). New Batch 4 judge calls (4 published + 1 excluded quota-hit) are null / pending Anthropic console reconciliation.",
     "excluded_private_rescore_pending_protocol": {
       "launch_id": "pa_t008_live_20261226_009",
       "task_id": "pa_t008_t008_o002_p01_new_referral_provider",
@@ -71,6 +76,32 @@
       "total_checks": 11,
       "snapshot_sha256": "7d49d3f86cc72f8ee2a1cd9b600494cf125c6a6c8daa49701e4160fc52435ded",
       "note": "Excluded from trials/ until maintainers confirm acceptance of offline deterministic re-scoring for an empty snapshot aborted by a pre-fix wrapper guard."
-    }
+    },
+    "reconciled_judge_cost_usd": {
+      "pa_t012_live_20261226_008": 0.7,
+      "separate_haiku_validation_usd": 0.01,
+      "reconciled_total_prior_usd": 0.71,
+      "console_refresh_utc": "2026-12-27T02:04:00Z"
+    },
+    "unreconciled_judge_cost_launches": [
+      "pa_t013_live_20261226_022",
+      "pa_t014_live_20261226_023",
+      "pa_t017_live_20261226_024",
+      "pa_t018_live_20261226_025"
+    ],
+    "excluded_invalid_quota_hit_batch4": [
+      {
+        "launch_id": "pa_t019_live_20261226_026",
+        "task_id": "pa_t019_t019_o001_p01_new_referral_provider",
+        "scoring_status": "invalid_oauth_quota_limit",
+        "exception_type": "NonZeroAgentExitCodeError",
+        "judge_invoked": true,
+        "judge_calls": 1,
+        "judge_api_cost_usd": null,
+        "cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+        "snapshot_sha256": "48f7cf36515a0bd3aa33d2bfadd4b24454a773adc3872b7c3194f63bfd57fb55",
+        "note": "Halted cleanly on ChatGPT OAuth usage limit (reset hint 6:28 AM ART); no retry performed. Excluded from trials/."
+      }
+    ]
   }
 }

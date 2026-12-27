@@ -1,14 +1,21 @@
 {
   "chi_bench_git_sha": null,
-  "image_digest": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
+  "image_digest": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
   "judge_model": "claude-opus-4-7",
   "harness_version": "1.1.0",
-  "schema": "hg-chi-pr39-batch3-provenance-v1",
+  "schema": "hg-chi-pr39-batch4-provenance-v1",
   "submission_id": "hg-chi-pa-t034-partial-003",
-  "generated_at_utc": "2026-12-27T02:05:32Z",
+  "generated_at_utc": "2026-12-27T03:19:33Z",
   "partial_coverage": {
-    "pa_provider": "17/25",
-    "overall": "17/75"
+    "pa_provider": "21/25",
+    "overall": "21/75"
+  },
+  "reconciled_prior_anthropic_billing": {
+    "key_label": "hg-chi-bench-judge-20261226",
+    "console_refresh_utc": "2026-12-27T02:04:00Z",
+    "pa_t012_008_opus_4_7_usd": 0.7,
+    "haiku_validation_usd": 0.01,
+    "total_prior_usd": 0.71
   },
   "published_live_trials": [
     {
@@ -106,13 +113,14 @@
       "judge_invoked": true,
       "judge_duration_s": 39.12,
       "agent_api_cost_usd": 0.0,
-      "judge_api_cost_usd": null,
+      "judge_api_cost_usd": 0.7,
       "used_marker_sha256": "f0542bfee5c89a364b0f355ddb2b93bc0503260900bfeb9682c46cc9f33b7809",
       "snapshot_sha256": "2f47ee338d0593327d631873d560f843e22d50b489aff45e0da73520e80e585b",
       "original_result_sha256": "4e854ce4d9d1c9b46b5494ceba50173141339a4e463ab79a329ef78d39baf71b",
       "public_result_sha256": "0a7e8acd747ec94ea8e2336ff3c5a646edbfadb91d1e7bd18b1fc3946475b4fe",
       "public_trajectory_zst_sha256": "4f7a9b7163c48d99b6ea56c19d2c8246ce3e7b21cd053f464240c59ef891a7f9",
-      "harbor_list_price_equivalent_usd": 0.5422382
+      "harbor_list_price_equivalent_usd": 0.5422382,
+      "judge_cost_source": "Anthropic console read-only reconciliation (refresh 2026-12-27 02:04 UTC, key hg-chi-bench-judge-20261226)"
     },
     {
       "launch_id": "pa_t021_live_20261226_010",
@@ -341,6 +349,102 @@
       "public_result_sha256": "55f043d67d8e7ef8ed2bffd936ecfc5d577ad38cb5bbc8266e409f9a844700da",
       "public_trajectory_zst_sha256": "2879053a8a446e0f7f76d8b22949f533a71e9cd4e7ec204ccd070ab7872fd1f8",
       "harbor_list_price_equivalent_usd": 0.3072427
+    },
+    {
+      "launch_id": "pa_t013_live_20261226_022",
+      "task_id": "pa_t013_t013_o002_p01_new_referral_provider",
+      "trial_name": "pa_t013_t013_o002_p01_new_referr__9ce3PXC",
+      "server_image": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.9230769230769231,
+      "passed_checks": 12,
+      "total_checks": 13,
+      "walltime_s": 174.076089,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 62.55,
+      "judge_total_rubrics": 4,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "722aa43ae58e7631e5a65889de1289bc72bc13932240c58800819689c9918214",
+      "snapshot_sha256": "d6d72bb40710588917c27a8062f762ef48bea579aeaf6646ab03b27be5a5e990",
+      "original_result_sha256": "15217edf7deefa188e6b8803579810b8a62646cdbc99a9497239308b75028667",
+      "public_result_sha256": "6b024bd8930b299072c234e5515a888625e34c48aa120292f18e95a2c5f66a27",
+      "public_trajectory_zst_sha256": "c648a675d526f11935920f2116dcfd875061fd350a56b3264302500b82c437cd",
+      "harbor_list_price_equivalent_usd": 0.45741909999999997
+    },
+    {
+      "launch_id": "pa_t014_live_20261226_023",
+      "task_id": "pa_t014_t014_o001_p01_new_referral_provider",
+      "trial_name": "pa_t014_t014_o001_p01_new_referr__r2NDhus",
+      "server_image": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.9,
+      "passed_checks": 9,
+      "total_checks": 10,
+      "walltime_s": 175.15975,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 42.98,
+      "judge_total_rubrics": 2,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "15ea14f8dc9c5a50ea85b2b1380e82be3d0370fd3ef520c834fdcc4998733da6",
+      "snapshot_sha256": "fb78be391e776d7b1897fd4838b63c8e05f0ebea79d16ce95f15974ec355ce45",
+      "original_result_sha256": "eeb39538ac2ec9f97bb13d4cccca8705bfff796287fed8bb1d544070bedcbe88",
+      "public_result_sha256": "d8e9b7b5151152eca385279e38e8209d10146cb8da216a42acb6a6934e5c6698",
+      "public_trajectory_zst_sha256": "f6f9682fd71b2da5a4e23f455b3e4493d23f1820f7c7e39affffcd2c5d006809",
+      "harbor_list_price_equivalent_usd": 0.43171420000000005
+    },
+    {
+      "launch_id": "pa_t017_live_20261226_024",
+      "task_id": "pa_t017_t017_o001_p01_new_referral_provider",
+      "trial_name": "pa_t017_t017_o001_p01_new_referr__ovNSLaG",
+      "server_image": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.8666666666666667,
+      "passed_checks": 13,
+      "total_checks": 15,
+      "walltime_s": 198.838851,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 87.63,
+      "judge_total_rubrics": 6,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "babff2de2c90b0bffa269605300e53b8be347d409977612cf3df0c27531b1cea",
+      "snapshot_sha256": "5a802b3cf51d1fb6b70ef681e6d5b39f21c76c1fa041752b60b4d1b4387d09ac",
+      "original_result_sha256": "4318fc05578cd2e6d9df5e39b3d91b383ba9743bfc558abf9260a7a77c7c5a46",
+      "public_result_sha256": "c7d36703bb5acb8e9229563e1882666acebe7e4b476fe2dcdf01d88e03af17cf",
+      "public_trajectory_zst_sha256": "27f60891519b49b0c2a6485b9fcff046c9803019692c09c5b1eee57a78be6d5f",
+      "harbor_list_price_equivalent_usd": 0.5078798
+    },
+    {
+      "launch_id": "pa_t018_live_20261226_025",
+      "task_id": "pa_t018_t018_o001_p01_new_referral_provider",
+      "trial_name": "pa_t018_t018_o001_p01_new_referr__Z6N5p86",
+      "server_image": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.8823529411764706,
+      "passed_checks": 15,
+      "total_checks": 17,
+      "walltime_s": 146.62613,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 192.57,
+      "judge_total_rubrics": 8,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "e73f0d5389c198c03b1c2dea501cfbe8afdbd95ce15c57830010e84bf1564518",
+      "snapshot_sha256": "423e0b2c609a5b4f91008b12731df8ea022d2541ad4a93703a6be7b224ebfc62",
+      "original_result_sha256": "f974c431c868f9ed1d7a51b71544f7267cfb71a6dc1810206e6d62b730276c8d",
+      "public_result_sha256": "31f0a24be27e4a8ced3cd2c0d7c8aeaa3ea857edd38f091dd3e9c21328e66f7d",
+      "public_trajectory_zst_sha256": "c3b5e2eeab469a889c0a680d75d80f462f6c3920e75453312090e77318167e67",
+      "harbor_list_price_equivalent_usd": 0.3933108
     }
   ],
   "excluded_private_rescore_pending_protocol": {
@@ -354,6 +458,24 @@
     "snapshot_sha256": "7d49d3f86cc72f8ee2a1cd9b600494cf125c6a6c8daa49701e4160fc52435ded",
     "note": "Excluded from trials/ until maintainers confirm acceptance of offline deterministic re-scoring for an empty snapshot aborted by a pre-fix wrapper guard."
   },
+  "excluded_batch4_quota_hit": [
+    {
+      "launch_id": "pa_t019_live_20261226_026",
+      "task_id": "pa_t019_t019_o001_p01_new_referral_provider",
+      "scoring_status": "invalid_oauth_quota_limit",
+      "exception_type": "NonZeroAgentExitCodeError",
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_api_cost_usd": null,
+      "cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "snapshot_sha256": "48f7cf36515a0bd3aa33d2bfadd4b24454a773adc3872b7c3194f63bfd57fb55",
+      "note": "Halted cleanly on ChatGPT OAuth usage limit (reset hint 6:28 AM ART); no retry performed. Excluded from trials/."
+    }
+  ],
+  "remaining_unlaunched_batch4": [
+    "pa_t022_live_20261226_027",
+    "pa_t023_live_20261226_028"
+  ],
   "prior_infra_attempts_without_valid_score": [
     "pa_t034_live_20261226_001 (codex-code-mode-host missing)",
     "pa_t034_live_20261226_002 (post-stop snapshot unrecoverable)",
