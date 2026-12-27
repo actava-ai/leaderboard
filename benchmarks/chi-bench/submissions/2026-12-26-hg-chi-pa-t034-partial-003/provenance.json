@@ -1,15 +1,15 @@
 {
   "chi_bench_git_sha": null,
-  "image_digest": "sha256:acdbf0a1b95151cb89481d3fe14ee9d859b3893bd5ec4e264025d505c8fc3058",
+  "image_digest": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
   "judge_model": "claude-opus-4-7",
   "harness_version": "1.1.0",
-  "schema": "hg-chi-pr39-um-batch3-provenance-v1",
+  "schema": "hg-chi-pr39-um-batch4-provenance-v1",
   "submission_id": "hg-chi-pa-t034-partial-003",
-  "generated_at_utc": "2026-12-27T12:00:28Z",
+  "generated_at_utc": "2026-12-27T12:34:17Z",
   "partial_coverage": {
     "pa_provider": "22/25",
-    "pa_um": "8/25",
-    "overall": "30/75"
+    "pa_um": "11/25",
+    "overall": "33/75"
   },
   "per_domain_dataset_content_sha256": {
     "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
@@ -18,10 +18,12 @@
   "combined_dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
   "reconciled_prior_anthropic_billing": {
     "opus_4_7_console_aggregate_at_1059_utc_usd": 4.85,
-    "pre_batch3_console_balance_usd": 3.27,
+    "post_batch3_console_balance_usd": 0.39,
+    "one_time_top_up_before_batch4_usd": 10.0,
+    "pre_batch4_console_balance_usd": 10.39,
     "separate_haiku_validation_usd": 0.01,
     "auto_top_up_enabled": false,
-    "note": "Aggregate USD 4.85 at 10:59 UTC predates UM-004..006; balance USD 3.27 verified pre-UM-Batch3 (UM-007..009 pending console detail); UM-003 had 0 judge calls (USD 0.00)."
+    "note": "Aggregate USD 4.85 at 10:59 UTC predates UM-004..006; balance USD 0.39 post-UM-Batch3, credited by one-time USD 10.00 top-up to USD 10.39 pre-UM-Batch4 (auto-recharge OFF); UM-004..012 billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00)."
   },
   "unreconciled_judge_cost_launches": [
     "um_t013_live_20261227_004",
@@ -29,7 +31,10 @@
     "um_t018_live_20261227_006",
     "um_t021_live_20261227_007",
     "um_t022_live_20261227_008",
-    "um_t023_live_20261227_009"
+    "um_t023_live_20261227_009",
+    "um_t024_live_20261227_010",
+    "um_t027_live_20261227_011",
+    "um_t028_live_20261227_012"
   ],
   "published_live_trials": [
     {
@@ -691,6 +696,84 @@
       "public_result_sha256": "54a3b0ecdd5de7fb1d6ae5729c11928e3c63bf68a318e877f838e80f0675d3bd",
       "public_trajectory_zst_sha256": "c73cff18e346c8d2755fc5b44c95390e92463127dd5daf85f8a4f18c5fb41d1b",
       "harbor_list_price_equivalent_usd": 0.40307329999999997
+    },
+    {
+      "domain": "pa_um",
+      "launch_id": "um_t024_live_20261227_010",
+      "task_id": "pa_t024_t024_o001_p01_nurse_review_payer",
+      "static_case_id": "CASE-3F5CB30F",
+      "trial_name": "pa_t024_t024_o001_p01_nurse_revi__HqoocGQ",
+      "server_image": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.9130434782608695,
+      "passed_checks": 21,
+      "total_checks": 23,
+      "walltime_s": 199.888282,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 111.06,
+      "judge_total_rubrics": 11,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "92b542beb8d05454421d41640b1b1db351df6858ad951c4e02269fc3573e556e",
+      "snapshot_sha256": "b42a24e409a56a7295c7109691f259fe0a72d14931611649ca4f3c437f248d95",
+      "original_result_sha256": "d0961eea51ae11052fea8171628ea34a47336af93898675dc7964e8726b7e0c6",
+      "public_result_sha256": "886dd21b354dc088de8a068925d8aa428c5d6c148cd19c913f548fa839d23bdc",
+      "public_trajectory_zst_sha256": "3989ba0cd4dcd564d6ce6852ba25749ddd7a5b657a0f80e9a8152e5ce71fec82",
+      "harbor_list_price_equivalent_usd": 0.4256553
+    },
+    {
+      "domain": "pa_um",
+      "launch_id": "um_t027_live_20261227_011",
+      "task_id": "pa_t027_t027_o002_p01_nurse_review_payer",
+      "static_case_id": "CASE-70FB6F70",
+      "trial_name": "pa_t027_t027_o002_p01_nurse_revi__groQvD4",
+      "server_image": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.972972972972973,
+      "passed_checks": 36,
+      "total_checks": 37,
+      "walltime_s": 237.447561,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 149.68,
+      "judge_total_rubrics": 14,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "54f74b416786c4527abcab17245f6a94abcccfba2eba0126d4694aed13abd0f1",
+      "snapshot_sha256": "6da7518abbc44641281ab1f7175a415218cd61985a555022fb89f578f5c935db",
+      "original_result_sha256": "3689dd519d8d4e36e8bab1efbc825fe54305f88de1b9c3dfffeba251577a244a",
+      "public_result_sha256": "ae7318fb3ff619fe72fdda62c14e18d23940180de08666fef274b91ef79a7025",
+      "public_trajectory_zst_sha256": "f027dc4e3d4dc91f625fc6296a50d7c53e960ae4fe4f763e7d029757f129372a",
+      "harbor_list_price_equivalent_usd": 0.4490675
+    },
+    {
+      "domain": "pa_um",
+      "launch_id": "um_t028_live_20261227_012",
+      "task_id": "pa_t028_t028_o001_p01_nurse_review_payer",
+      "static_case_id": "CASE-0EAA0F45",
+      "trial_name": "pa_t028_t028_o001_p01_nurse_revi__6LCzmsa",
+      "server_image": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.6153846153846154,
+      "passed_checks": 16,
+      "total_checks": 26,
+      "walltime_s": 160.122065,
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 127.05,
+      "judge_total_rubrics": 12,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "b0f2d6f85994cb66c017be204706feb8abfe3a589cc875f09a2bdfc0ff37befd",
+      "snapshot_sha256": "90e7620a307002c7f70b111c88abde8c9d96aabeb989552cce260b0e6675398d",
+      "original_result_sha256": "821cc13197adc36d853763c4acd2a6f2f232250ce90e0775fc4fcb58d42b3632",
+      "public_result_sha256": "d0797fc86dc3b92855ae7de011a946cbd58d44b72119575c34b02e3d3edaeb51",
+      "public_trajectory_zst_sha256": "4f4c59c63f14da25985fc31ea2a765184ebb0925624c9c5899cd3f7717aeec7c",
+      "harbor_list_price_equivalent_usd": 0.3589716
     }
   ],
   "excluded_private_rescore_pending_protocol": {

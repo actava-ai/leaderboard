@@ -5,21 +5,22 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 30/75 overall (22/25 Provider, 8/25 UM;
-    13 PASS, 17 FAIL; overall pass@1=0.433333, mean fractional=0.810872; pa_provider
-    9/22 pass@1=0.409091; pa_um 4/8 pass@1=0.500000, mean fractional=0.905866). Not
+  notes: 'WIP partial evidence checkpoint: 33/75 overall (22/25 Provider, 11/25 UM;
+    13 PASS, 20 FAIL; overall pass@1=0.393939, mean fractional=0.812957; pa_provider
+    9/22 pass@1=0.409091; pa_um 4/11 pass@1=0.363636, mean fractional=0.886212). Not
     a complete benchmark or leaderboard ranking claim; please keep unmerged pending
     expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API
-    USD 0.00; Harbor list-price equiv USD 11.805898 not billed). Anthropic claude-opus-4-7
-    judge: console aggregate USD 4.85 as of 10:59 UTC (pre-UM-Batch2; balance USD
-    3.27 pre-UM-Batch3, auto-recharge OFF); UM-004..009 billed USD null pending Anthropic
-    console reconciliation (UM-003 had 0 judge calls / USD 0.00). Excluded private
-    runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_provider pa_t008) offline
-    deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_provider pa_t019)
-    OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_provider
-    pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls /
-    USD 0.00); (4) um_t011_live_20261227_002 (pa_um pa_t011) invalid upstream save_auth_header(None)
-    bug -> HTTP 400 on /export (0 judge calls / USD 0.00).'
+    USD 0.00; Harbor list-price equiv USD 13.039593 not billed). Anthropic claude-opus-4-7
+    judge: console aggregate USD 4.85 as of 10:59 UTC (pre-UM-Batch2); balance USD
+    0.39 post-UM-Batch3, credited by one-time USD 10.00 top-up to USD 10.39 pre-UM-Batch4
+    (auto-recharge OFF); UM-004..012 billed USD null pending Anthropic console reconciliation
+    (UM-003 had 0 judge calls / USD 0.00). Excluded private runs (not in trials/):
+    (1) pa_t008_live_20261226_009 (pa_provider pa_t008) offline deterministic FAIL
+    0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_provider pa_t019) OAuth quota hit
+    (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_provider pa_t022) healthy
+    runtime/MCP, agent created no case (cases=0, 0 judge calls / USD 0.00); (4) um_t011_live_20261227_002
+    (pa_um pa_t011) invalid upstream save_auth_header(None) bug -> HTTP 400 on /export
+    (0 judge calls / USD 0.00).'
 run:
   environment: docker
   n_attempts: 1
