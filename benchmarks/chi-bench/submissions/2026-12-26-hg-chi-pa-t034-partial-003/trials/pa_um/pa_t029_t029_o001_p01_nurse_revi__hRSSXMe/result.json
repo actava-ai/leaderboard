@@ -1,0 +1,121 @@
+{
+  "id": "32e4973d-d30a-4b04-8717-a60fe0a9cb3b",
+  "task_name": "actava-ai/pa_t029_t029_o001_p01_nurse_review_payer",
+  "trial_name": "pa_t029_t029_o001_p01_nurse_revi__hRSSXMe",
+  "trial_uri": "trials/pa_um/pa_t029_t029_o001_p01_nurse_revi__hRSSXMe",
+  "task_id": {
+    "path": "/tmp/chi_bench-modal-0skto9sj/pa_t029_t029_o001_p01_nurse_review_payer"
+  },
+  "source": "chi_bench-modal-0skto9sj",
+  "task_checksum": "92dcd29f3160f9e408512b82e119f2d6106b3a813a4ecaf785cabfc9597d47bd",
+  "config": {
+    "task": {
+      "path": "data/prior_auth_um/tasks/pa_t029_t029_o001_p01_nurse_review_payer",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": "chi_bench-modal-0skto9sj"
+    },
+    "trial_name": "pa_t029_t029_o001_p01_nurse_revi__hRSSXMe",
+    "trials_dir": "trials",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": null,
+      "import_path": "chi_bench.experiment.agents.hg_closure_codex_harness:HGClosureCodexHarness",
+      "model_name": "openai/gpt-6.1-sol",
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "mcp_servers": []
+    },
+    "environment": {
+      "type": null,
+      "import_path": "chi_bench.experiment.docker_env:ChiBenchDockerEnvironment",
+      "force_build": false,
+      "delete": true,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {
+        "data_root": "data",
+        "dataset_content_sha256": "e38e06f89a068100fb073332bbdf09ded869082384ab517f47077a2bb97f1b53",
+        "dataset_domains": [
+          "pa_um"
+        ],
+        "image": "sha256:d26f5050694570178a4d86bb3fecb3911a73b96e9e9cf079c660eb8ab2872af9",
+        "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746"
+      },
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "job_id": "6c4d3843-9f1b-4a7d-a23a-2734b110fd50"
+  },
+  "agent_info": {
+    "name": "hg-closure-codex",
+    "version": "0.167.0",
+    "model_info": {
+      "name": "gpt-6.1-sol",
+      "provider": "openai"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 1992495,
+    "n_cache_tokens": 1875180,
+    "n_output_tokens": 8855,
+    "cost_usd": 0.510698,
+    "rollout_details": null,
+    "metadata": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null,
+  "started_at": "2026-12-27T12:40:42.904941Z",
+  "finished_at": "2026-12-27T12:47:08.427495Z",
+  "environment_setup": {
+    "started_at": "2026-12-27T12:40:43.012023Z",
+    "finished_at": "2026-12-27T12:41:17.875767Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-27T12:41:17.875845Z",
+    "finished_at": "2026-12-27T12:41:18.816999Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-27T12:41:18.817173Z",
+    "finished_at": "2026-12-27T12:45:39.874528Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-27T12:45:43.794567Z",
+    "finished_at": "2026-12-27T12:47:07.622992Z"
+  },
+  "step_results": null
+}

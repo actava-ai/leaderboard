@@ -1,0 +1,221 @@
+{
+  "schema": "chi-bench/submission/v1",
+  "submission": {
+    "id": "hg-chi-pa-t034-partial-003",
+    "team": "HG-Market-System",
+    "contact": "https://github.com/hgreco85",
+    "agent": "hg-closure-codex",
+    "model": "openai/gpt-6.1-sol",
+    "notes": "WIP partial evidence checkpoint: 38/75 overall (22/25 Provider, 14/25 UM, 2/25 CM; 14 PASS, 24 FAIL; overall pass@1=0.368421, mean fractional=0.791468; pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/2 pass@1=0.000000, mean fractional=0.384615). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.744782 not billed). Anthropic balance USD 3.27 observed pre-CM003 (auto-recharge OFF; CM002 total delta USD 1.64, CM001 invalid delta USD 0.82). CM003 uses official claude-sonnet-5 patient simulator (10/20 turns, official ref est USD 0.115434, conservative local est USD 0.173151) and claude-opus-4-7 judge (max 1 post-stop); actual billed Anthropic USD null pending console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 offline FAIL 1/11; (2) pa_t019_live_20261226_026 OAuth quota hit; (3) pa_t022_live_20261226_027 cases=0; (4) um_t011_live_20261227_002 upstream save_auth_header(None) HTTP 400; (5) cm_afib_live_20261227_001 OAuth quota hit (invalid, 1 judge call USD 0.82).",
+    "submitted_at": "2026-12-27T21:50:56Z"
+  },
+  "dataset": {
+    "version": "chi-bench-v1.0.0",
+    "content_sha256": "34071db54561182b5922ed0fdc527b48a6d9d0c163a791478ddaa6718e6ca5ae",
+    "domains": [
+      "pa_provider",
+      "pa_um",
+      "cm"
+    ],
+    "name": "chi-bench"
+  },
+  "results": {
+    "overall": {
+      "n_trials": 38,
+      "n_tasks": 38,
+      "pass_at_1": 0.368421,
+      "mean_cost_usd": 0.0,
+      "mean_walltime_s": 192.22272
+    },
+    "per_domain": {
+      "pa_provider": {
+        "n_trials": 22,
+        "n_tasks": 22,
+        "pass_at_1": 0.409091,
+        "mean_cost_usd": 0.0,
+        "mean_walltime_s": 155.787462
+      },
+      "pa_um": {
+        "n_trials": 14,
+        "n_tasks": 14,
+        "pass_at_1": 0.357143,
+        "mean_cost_usd": 0.0,
+        "mean_walltime_s": 208.959481
+      },
+      "cm": {
+        "n_trials": 2,
+        "n_tasks": 2,
+        "pass_at_1": 0.0,
+        "mean_cost_usd": 0.0,
+        "mean_walltime_s": 475.853225
+      }
+    },
+    "mean_cost_usd": 0.0,
+    "mean_walltime_s": 192.22272
+  },
+  "provenance": {
+    "chi_bench_git_sha": null,
+    "image_digest": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+    "judge_model": "claude-opus-4-7",
+    "harness_version": "1.1.0",
+    "partial_coverage": {
+      "pa_provider": "22/25",
+      "pa_um": "14/25",
+      "cm": "2/25",
+      "overall": "38/75"
+    },
+    "mean_fractional_reward": 0.791468,
+    "server_images_used": {
+      "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
+      "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
+      "pa_t012_008": "sha256:557e189ca17a98adc1792d388cd109cf5d0df03fe55c2d614040b55a9d982c6b",
+      "batch3_010_to_021": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
+      "batch4_022_to_025": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "um_batch1_t008_001": "sha256:522587dd8c2551dfcb0198fbb93264e6de2339a13ef2eeb901346d701228d6de",
+      "um_batch2_004_to_006": "sha256:99bc0cb7e95e9d0cb4b20bf39d1e45d31c9c70869ed0527c6215921819a11296",
+      "um_batch3_007_to_009": "sha256:acdbf0a1b95151cb89481d3fe14ee9d859b3893bd5ec4e264025d505c8fc3058",
+      "um_batch4_010_to_012": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
+      "um_batch5_013_to_015": "sha256:d26f5050694570178a4d86bb3fecb3911a73b96e9e9cf079c660eb8ab2872af9",
+      "cm_pilot_002": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49",
+      "cm_pilot_003": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49"
+    },
+    "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
+    "dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
+    "agent_provider": "chatgpt_oauth_included",
+    "judge_calls_total": 21,
+    "judge_invoked_trials": [
+      "pa_t012_t012_o001_p01_new_referral_provider",
+      "pa_t013_t013_o002_p01_new_referral_provider",
+      "pa_t014_t014_o001_p01_new_referral_provider",
+      "pa_t017_t017_o001_p01_new_referral_provider",
+      "pa_t018_t018_o001_p01_new_referral_provider",
+      "pa_t023_t023_o003_p01_new_referral_provider",
+      "pa_t008_t008_o002_p01_mdreview_payer",
+      "pa_t013_t013_o002_p01_nurse_review_payer",
+      "pa_t017_t017_o001_p01_mdreview_payer",
+      "pa_t018_t018_o001_p01_mdreview_payer",
+      "pa_t021_t021_o003_p01_mdreview_payer",
+      "pa_t022_t022_o001_p01_nurse_review_payer",
+      "pa_t023_t023_o003_p01_triage_payer",
+      "pa_t024_t024_o001_p01_nurse_review_payer",
+      "pa_t027_t027_o002_p01_nurse_review_payer",
+      "pa_t028_t028_o001_p01_nurse_review_payer",
+      "pa_t029_t029_o001_p01_nurse_review_payer",
+      "pa_t030_t030_o002_p01_triage_payer",
+      "pa_t033_t033_o001_p01_triage_payer",
+      "cm_anorexia_hard_refuses_001",
+      "cm_asthma_low_coop_001"
+    ],
+    "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 8.054562 not billed) + 0 judge calls on 16/21 trials. Reconciled Anthropic billing for 008 (pa_t012): USD 0.70 (Haiku validation ~$0.01 separate). New Batch 4 judge calls (4 published + 1 excluded quota-hit) are null / pending Anthropic console reconciliation.",
+    "excluded_private_rescore_pending_protocol": {
+      "launch_id": "pa_t008_live_20261226_009",
+      "task_id": "pa_t008_t008_o002_p01_new_referral_provider",
+      "offline_official_status": "valid",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.09090909090909091,
+      "passed_checks": 1,
+      "total_checks": 11,
+      "snapshot_sha256": "7d49d3f86cc72f8ee2a1cd9b600494cf125c6a6c8daa49701e4160fc52435ded",
+      "note": "Excluded from trials/ until maintainers confirm acceptance of offline deterministic re-scoring for an empty snapshot aborted by a pre-fix wrapper guard."
+    },
+    "reconciled_judge_cost_usd": {
+      "opus_4_7_console_aggregate_at_1159_utc_usd": 6.04,
+      "one_time_top_up_before_batch4_usd": 10.0,
+      "pre_batch5_console_balance_usd": 7.93,
+      "separate_haiku_validation_usd": 0.01,
+      "auto_top_up_enabled": false,
+      "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00).",
+      "pre_cm002_console_balance_usd": 4.91,
+      "cm001_invalid_delta_usd": 0.82,
+      "pre_cm003_console_balance_usd": 3.27,
+      "cm002_total_delta_usd": 1.64
+    },
+    "unreconciled_judge_cost_launches": [
+      "um_t013_live_20261227_004",
+      "um_t017_live_20261227_005",
+      "um_t018_live_20261227_006",
+      "um_t021_live_20261227_007",
+      "um_t022_live_20261227_008",
+      "um_t023_live_20261227_009",
+      "um_t024_live_20261227_010",
+      "um_t027_live_20261227_011",
+      "um_t028_live_20261227_012",
+      "um_t029_live_20261227_013",
+      "um_t030_live_20261227_014",
+      "um_t033_live_20261227_015"
+    ],
+    "excluded_invalid_quota_hit_batch4": [
+      {
+        "launch_id": "pa_t019_live_20261226_026",
+        "task_id": "pa_t019_t019_o001_p01_new_referral_provider",
+        "scoring_status": "invalid_oauth_quota_limit",
+        "exception_type": "NonZeroAgentExitCodeError",
+        "judge_invoked": true,
+        "judge_calls": 1,
+        "judge_api_cost_usd": null,
+        "cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+        "snapshot_sha256": "48f7cf36515a0bd3aa33d2bfadd4b24454a773adc3872b7c3194f63bfd57fb55",
+        "note": "Halted cleanly on ChatGPT OAuth usage limit (reset hint 6:28 AM ART); no retry performed. Excluded from trials/."
+      }
+    ],
+    "excluded_batch4_resume_027_no_case": {
+      "launch_id": "pa_t022_live_20261226_027",
+      "task_id": "pa_t022_t022_o001_p01_new_referral_provider",
+      "status": "invalid_guard_aborted_no_case",
+      "snapshot_sha256": "1bf93277c7aac25ad64ba87c4ef8e6f5f88957c4c0051ed4c5bbfe6513d3f61b",
+      "offline_deterministic_rescore_possible": false,
+      "judge_calls": 0,
+      "judge_api_cost_usd": 0.0,
+      "note": "Healthy runtime/MCP (22 HTTP 200, 0 MCP errors); agent created no case (cases=0). Judge-eligible so official verifier invokes WorkspaceJudge even on empty snapshot (blocked under freeze offline)."
+    },
+    "mean_fractional_reward_per_domain": {
+      "pa_provider": 0.776329,
+      "pa_um": 0.87338,
+      "cm": 0.384615
+    },
+    "per_domain_dataset_content_sha256": {
+      "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+      "pa_um": "e38e06f89a068100fb073332bbdf09ded869082384ab517f47077a2bb97f1b53"
+    },
+    "excluded_um_batch1_002_export_400": {
+      "launch_id": "um_t011_live_20261227_002",
+      "task_id": "pa_t011_t011_o003_p01_intake_payer",
+      "static_case_id": "CASE-6B9F238D",
+      "status": "invalid_export_http_400_add_tests_dir_error",
+      "exception_type": "AddTestsDirError",
+      "judge_calls": 0,
+      "judge_api_cost_usd": 0.0,
+      "agent_api_cost_usd": 0.0,
+      "agent_harbor_list_price_equiv_usd": 0.30856249999999996,
+      "note": "MCP session healthy (all /mcp calls HTTP 200/202, clean DELETE /mcp 200); /export returned HTTP 400 Bad Request inside begin_verification(). Batch halted fail-closed; um_t012_live_20261227_003 remains unlaunched.",
+      "diagnosis": "UPSTREAM_INTAKE_SAVE_AUTH_HEADER_EXPLICIT_NONE_BUG_NOT_GENERAL_RUNTIME_FAILURE"
+    },
+    "agent_images_used": {
+      "default_provider_um": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
+      "cm_pilot_002": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7",
+      "cm_pilot_003": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7"
+    },
+    "patient_simulator_runs": [
+      {
+        "launch_id": "cm_anorexia_live_20261227_002",
+        "model": "claude-sonnet-5",
+        "calls_attempted": 10,
+        "calls_succeeded": 10,
+        "est_official_ref_usd": 0.117382,
+        "est_conservative_usd": 0.176073,
+        "actual_api_cost_usd": null,
+        "reconciliation_status": "pending_anthropic_console_reconciliation"
+      },
+      {
+        "launch_id": "cm_asthma_live_20261227_003",
+        "model": "claude-sonnet-5",
+        "calls_attempted": 10,
+        "calls_succeeded": 10,
+        "est_official_ref_usd": 0.115434,
+        "est_conservative_usd": 0.173151,
+        "actual_api_cost_usd": null,
+        "reconciliation_status": "pending_anthropic_console_reconciliation"
+      }
+    ]
+  }
+}
