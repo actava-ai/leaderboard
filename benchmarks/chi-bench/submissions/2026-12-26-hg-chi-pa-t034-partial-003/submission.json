@@ -6,8 +6,8 @@
     "contact": "https://github.com/hgreco85",
     "agent": "hg-closure-codex",
     "model": "openai/gpt-6.1-sol",
-    "notes": "WIP partial evidence checkpoint: 5/25 Provider tasks, 5/75 overall (2 PASS, 3 FAIL; pass@1=0.40, mean fractional=0.614848). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 1.897269 not billed). Anthropic claude-opus-4-7 judge was NOT invoked on t034/t011/t015/t016 and was invoked EXACTLY ONCE on t012 (39.12s, billed USD not emitted by upstream judge; pending Anthropic console reconciliation). One additional run, pa_t008_live_20261226_009 (pa_t008), completed agent execution and was later scored offline via the unmodified official deterministic verifier as valid FAIL (0.0, 1/11) due to a pre-fix guard bug on empty snapshots; it is retained privately and excluded from trials/ pending official maintainer confirmation on offline re-score attribution.",
-    "submitted_at": "2026-12-27T01:09:10Z"
+    "notes": "WIP partial evidence checkpoint: 17/25 Provider tasks, 17/75 overall (9 PASS, 8 FAIL; pass@1=0.529412, mean fractional=0.744118). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 6.264238 not billed). Anthropic claude-opus-4-7 judge was NOT invoked on 16/17 published trials (USD 0.00) and invoked EXACTLY ONCE on t012 (39.12s, billed USD not emitted by upstream judge; pending Anthropic console reconciliation). One additional run, pa_t008_live_20261226_009 (pa_t008), completed agent execution and was scored offline via the unmodified official deterministic verifier as valid FAIL (0.0, 1/11); retained privately and excluded from trials/ pending official confirmation on offline re-score attribution.",
+    "submitted_at": "2026-12-27T02:05:32Z"
   },
   "dataset": {
     "version": "chi-bench-v1.0.0",
@@ -19,37 +19,39 @@
   },
   "results": {
     "overall": {
-      "n_trials": 5,
-      "n_tasks": 5,
-      "pass_at_1": 0.4,
+      "n_trials": 17,
+      "n_tasks": 17,
+      "pass_at_1": 0.529412,
       "mean_cost_usd": 0.0,
-      "mean_walltime_s": 154.117452
+      "mean_walltime_s": 151.408338
     },
     "per_domain": {
       "pa_provider": {
-        "n_trials": 5,
-        "n_tasks": 5,
-        "pass_at_1": 0.4,
+        "n_trials": 17,
+        "n_tasks": 17,
+        "pass_at_1": 0.529412,
         "mean_cost_usd": 0.0,
-        "mean_walltime_s": 154.117452
+        "mean_walltime_s": 151.408338
       }
     },
     "mean_cost_usd": 0.0,
-    "mean_walltime_s": 154.117452
+    "mean_walltime_s": 151.408338
   },
   "provenance": {
     "chi_bench_git_sha": null,
-    "image_digest": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
+    "image_digest": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
     "judge_model": "claude-opus-4-7",
     "harness_version": "1.1.0",
     "partial_coverage": {
-      "pa_provider": "5/25",
-      "overall": "5/75"
+      "pa_provider": "17/25",
+      "overall": "17/75"
     },
+    "mean_fractional_reward": 0.744118,
     "server_images_used": {
       "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
       "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
-      "pa_t012_008": "sha256:557e189ca17a98adc1792d388cd109cf5d0df03fe55c2d614040b55a9d982c6b"
+      "pa_t012_008": "sha256:557e189ca17a98adc1792d388cd109cf5d0df03fe55c2d614040b55a9d982c6b",
+      "batch3_010_to_021": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230"
     },
     "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
     "dataset_content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
@@ -58,7 +60,7 @@
     "judge_invoked_trials": [
       "pa_t012_t012_o001_p01_new_referral_provider"
     ],
-    "cost_basis": "mean_cost_usd=0.0 reflects agent API cost (USD 0.00 on included ChatGPT OAuth; Harbor list-price equivalent USD 1.897269 not billed) plus 0 judge calls on t034/t011/t015/t016. Single claude-opus-4-7 judge call on t012 (39.12s) is unmetered by upstream WorkspaceJudge and pending Anthropic billing console reconciliation.",
+    "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 6.264238 not billed) + 0 judge calls on 16/17 trials. Single claude-opus-4-7 judge call on t012 (39.12s) unmetered by upstream WorkspaceJudge, pending Anthropic billing reconciliation.",
     "excluded_private_rescore_pending_protocol": {
       "launch_id": "pa_t008_live_20261226_009",
       "task_id": "pa_t008_t008_o002_p01_new_referral_provider",
@@ -69,7 +71,6 @@
       "total_checks": 11,
       "snapshot_sha256": "7d49d3f86cc72f8ee2a1cd9b600494cf125c6a6c8daa49701e4160fc52435ded",
       "note": "Excluded from trials/ until maintainers confirm acceptance of offline deterministic re-scoring for an empty snapshot aborted by a pre-fix wrapper guard."
-    },
-    "mean_fractional_reward": 0.6148484848484849
+    }
   }
 }
