@@ -5,11 +5,17 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 1/25 Provider tasks, 1/75 overall. 1/1
-    valid deterministic pass, not a complete benchmark or leaderboard ranking claim;
-    please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH
-    via included OAuth, actual incremental API USD 0; configured Anthropic judge was
-    not invoked on this non-submit-path task.'
+  notes: 'WIP partial evidence checkpoint: 5/25 Provider tasks, 5/75 overall (2 PASS,
+    3 FAIL; pass@1=0.40, mean fractional=0.614848). Not a complete benchmark or leaderboard
+    ranking claim; please keep unmerged pending expansion or maintainer guidance.
+    GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv
+    USD 1.897269 not billed). Anthropic claude-opus-4-7 judge was NOT invoked on t034/t011/t015/t016
+    and was invoked EXACTLY ONCE on t012 (39.12s, billed USD not emitted by upstream
+    judge; pending Anthropic console reconciliation). One additional run, pa_t008_live_20261226_009
+    (pa_t008), completed agent execution and was later scored offline via the unmodified
+    official deterministic verifier as valid FAIL (0.0, 1/11) due to a pre-fix guard
+    bug on empty snapshots; it is retained privately and excluded from trials/ pending
+    official maintainer confirmation on offline re-score attribution.'
 run:
   environment: docker
   n_attempts: 1
