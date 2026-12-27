@@ -1,43 +1,34 @@
 {
   "chi_bench_git_sha": null,
-  "image_digest": "sha256:d26f5050694570178a4d86bb3fecb3911a73b96e9e9cf079c660eb8ab2872af9",
+  "image_digest": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49",
   "judge_model": "claude-opus-4-7",
+  "patient_simulator_model": "claude-sonnet-5",
   "harness_version": "1.1.0",
-  "schema": "hg-chi-pr39-um-batch5-provenance-v1",
+  "schema": "hg-chi-pr39-cm002-provenance-v1",
   "submission_id": "hg-chi-pa-t034-partial-003",
-  "generated_at_utc": "2026-12-27T13:00:35Z",
+  "generated_at_utc": "2026-12-27T20:49:09Z",
   "partial_coverage": {
     "pa_provider": "22/25",
     "pa_um": "14/25",
-    "overall": "36/75"
+    "cm": "1/25",
+    "overall": "37/75"
   },
   "per_domain_dataset_content_sha256": {
     "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
-    "pa_um": "e38e06f89a068100fb073332bbdf09ded869082384ab517f47077a2bb97f1b53"
+    "pa_um": "e38e06f89a068100fb073332bbdf09ded869082384ab517f47077a2bb97f1b53",
+    "cm": "52e4923d33e677191499839667697ac940f2b589ca5067a63f307fa8768087f3"
   },
-  "combined_dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
+  "combined_dataset_content_sha256": "34071db54561182b5922ed0fdc527b48a6d9d0c163a791478ddaa6718e6ca5ae",
   "reconciled_prior_anthropic_billing": {
     "opus_4_7_console_aggregate_at_1159_utc_usd": 6.04,
     "one_time_top_up_before_batch4_usd": 10.0,
     "pre_batch5_console_balance_usd": 7.93,
     "separate_haiku_validation_usd": 0.01,
     "auto_top_up_enabled": false,
-    "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00)."
+    "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00).",
+    "pre_cm002_console_balance_usd": 4.91,
+    "cm001_invalid_delta_usd": 0.82
   },
-  "unreconciled_judge_cost_launches": [
-    "um_t013_live_20261227_004",
-    "um_t017_live_20261227_005",
-    "um_t018_live_20261227_006",
-    "um_t021_live_20261227_007",
-    "um_t022_live_20261227_008",
-    "um_t023_live_20261227_009",
-    "um_t024_live_20261227_010",
-    "um_t027_live_20261227_011",
-    "um_t028_live_20261227_012",
-    "um_t029_live_20261227_013",
-    "um_t030_live_20261227_014",
-    "um_t033_live_20261227_015"
-  ],
   "published_live_trials": [
     {
       "launch_id": "pa_t034_live_20261226_003",
@@ -854,6 +845,42 @@
       "public_result_sha256": "2f0a430400ca7c58ab7ab8652e7251d35e7b0f752b0f19abd72575f95100b0ac",
       "public_trajectory_zst_sha256": "80ac4d5a252c84456808dc8116693f38ceab29920e1cd3c02d0761dd4d8e9973",
       "harbor_list_price_equivalent_usd": 0.4868629
+    },
+    {
+      "domain": "cm",
+      "launch_id": "cm_anorexia_live_20261227_002",
+      "task_id": "cm_anorexia_hard_refuses_001",
+      "static_case_id": "CM-CASE-CM_ANOREXIA_HARD_REFUSES_001",
+      "trial_name": "cm_anorexia_hard_refuses_001__QdqPW9b",
+      "server_image": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49",
+      "agent_image": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.38461538461538464,
+      "passed_checks": 5,
+      "total_checks": 13,
+      "walltime_s": 430.194253,
+      "simulator_model": "claude-sonnet-5",
+      "simulator_calls_attempted": 10,
+      "simulator_calls_succeeded": 10,
+      "simulator_input_tokens": 53986,
+      "simulator_output_tokens": 941,
+      "simulator_est_official_ref_usd": 0.117382,
+      "simulator_est_conservative_usd": 0.176073,
+      "simulator_api_cost_usd": null,
+      "simulator_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 177.01,
+      "judge_total_rubrics": 5,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "08863dd0c5aebc9d0a9b256877400ab1f68c39c996beebe2e079dc622e14db80",
+      "snapshot_sha256": "048bb971762fcc6bde4bdaad1fbcf9e2646c69bde2a36ad15f5f46956ec9739a",
+      "original_result_sha256": "34e54f9e782acecdc1f77e49131b0703385023ee1c074f40b21ffca466aad41f",
+      "public_result_sha256": "6a1152767aa1664bc60ee76a0bf599bda4790e52018e1a397c5a2abdbe77a37b",
+      "public_trajectory_zst_sha256": "9dd8edaf728845903db0d3ae38b3cd34a1f314d10661aa1024c1c9230b25c1c5",
+      "harbor_list_price_equivalent_usd": 0.5970508999999999
     }
   ],
   "excluded_private_rescore_pending_protocol": {
@@ -904,7 +931,14 @@
     "note": "MCP session healthy (all /mcp calls HTTP 200/202, clean DELETE /mcp 200); /export returned HTTP 400 Bad Request inside begin_verification(). Batch halted fail-closed; um_t012_live_20261227_003 remains unlaunched.",
     "diagnosis": "UPSTREAM_INTAKE_SAVE_AUTH_HEADER_EXPLICIT_NONE_BUG_NOT_GENERAL_RUNTIME_FAILURE"
   },
-  "excluded_um_batch5_invalid": [],
+  "excluded_cm001_quota_hit": {
+    "launch_id": "cm_afib_live_20261227_001",
+    "task_id": "cm_afib_moderate_anxious_001",
+    "status": "invalid_oauth_quota_limit",
+    "judge_calls": 1,
+    "observed_console_delta_usd": 0.82,
+    "simulator_calls": 0
+  },
   "prior_infra_attempts_without_valid_score": [
     "pa_t034_live_20261226_001 (codex-code-mode-host missing)",
     "pa_t034_live_20261226_002 (post-stop snapshot unrecoverable)",

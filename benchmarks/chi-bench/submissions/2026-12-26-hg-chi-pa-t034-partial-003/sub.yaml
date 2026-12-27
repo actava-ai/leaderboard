@@ -5,22 +5,20 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 36/75 overall (22/25 Provider, 14/25 UM;
-    14 PASS, 22 FAIL; overall pass@1=0.388889, mean fractional=0.814071; pa_provider
-    9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143, mean fractional=0.873380). Not
-    a complete benchmark or leaderboard ranking claim; please keep unmerged pending
-    expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API
-    USD 0.00; Harbor list-price equiv USD 14.477045 not billed). Anthropic claude-opus-4-7
-    judge: console aggregate USD 6.04 as of 11:59 UTC (pre-UM-Batch4); balance USD
-    7.93 pre-UM-Batch5 (following one-time USD 10.00 top-up prior to UM-Batch4; auto-recharge
-    OFF); UM launch(es) [004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015]
-    billed USD null pending Anthropic console reconciliation (UM-003 had 0 judge calls
-    / USD 0.00). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009
-    (pa_provider pa_t008) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026
-    (pa_provider pa_t019) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027
-    (pa_provider pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge
-    calls / USD 0.00); (4) um_t011_live_20261227_002 (pa_um pa_t011) invalid upstream
-    save_auth_header(None) bug -> HTTP 400 on /export (0 judge calls / USD 0.00).'
+  notes: 'WIP partial evidence checkpoint: 37/75 overall (22/25 Provider, 14/25 UM,
+    1/25 CM; 14 PASS, 23 FAIL; overall pass@1=0.378378, mean fractional=0.802464;
+    pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/1 pass@1=0.000000,
+    mean fractional=0.384615). Not a complete benchmark or leaderboard ranking claim;
+    please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH
+    via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.074096
+    not billed). Anthropic balance USD 4.91 observed pre-CM002 (16:36 ART, auto-recharge
+    OFF; CM001 delta USD 0.82). CM002 uses official claude-sonnet-5 patient simulator
+    (10/30 turns, official ref est USD 0.117382, conservative local est USD 0.176073)
+    and claude-opus-4-7 judge (max 1 post-stop); actual billed Anthropic USD null
+    pending console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009
+    offline FAIL 1/11; (2) pa_t019_live_20261226_026 OAuth quota hit; (3) pa_t022_live_20261226_027
+    cases=0; (4) um_t011_live_20261227_002 upstream save_auth_header(None) HTTP 400;
+    (5) cm_afib_live_20261227_001 OAuth quota hit (invalid, 1 judge call USD 0.82).'
 run:
   environment: docker
   n_attempts: 1
@@ -28,10 +26,11 @@ run:
   max_retries: 0
 dataset:
   version: chi-bench-v1.0.0
-  content_sha256: 7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0
+  content_sha256: 34071db54561182b5922ed0fdc527b48a6d9d0c163a791478ddaa6718e6ca5ae
   domains:
   - pa_provider
   - pa_um
+  - cm
 paths:
   data_root: data
   output_root: logs/submissions/hg-chi-pa-t034-partial-003
