@@ -1,8 +1,8 @@
 # HG-Market-System | CHI-Bench WIP partial evidence
 
-**Coverage 21/75 overall; Provider 21/25 (9 PASS, 12 FAIL; pass@1 = 0.428571, mean fractional = 0.772481).** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
+**Coverage 22/75 overall; Provider 22/25 (9 PASS, 13 FAIL; pass@1 = 0.409091, mean fractional = 0.776329).** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
 
-## Included valid live trials (21 × exact 4-file contract)
+## Included valid live trials (22 × exact 4-file contract)
 | Task | Launch | Server image | Binary | Fractional | Checks | Judge |
 | --- | --- | --- | ---: | ---: | ---: | --- |
 | `pa_t034_t034_o002_p01_new_referral_provider` | `003` | `926a8838…` | `1.0` | `1.0000` | `11/11` | No (USD 0) |
@@ -22,20 +22,18 @@
 | `pa_t033_t033_o001_p01_new_referral_provider` | `019` | `12fcdbcc…` | `1.0` | `1.0000` | `11/11` | No (USD 0) |
 | `pa_t035_t035_o001_p01_new_referral_provider` | `020` | `12fcdbcc…` | `1.0` | `1.0000` | `12/12` | No (USD 0) |
 | `pa_t036_t036_o002_p01_new_referral_provider` | `021` | `12fcdbcc…` | `1.0` | `1.0000` | `12/12` | No (USD 0) |
-| `pa_t013_t013_o002_p01_new_referral_provider` | `022` | `04e169c1…` | `0.0` | `0.9231` | `12/13` | Yes (1 Opus 4.7, 62.55s, USD null — pending console) |
-| `pa_t014_t014_o001_p01_new_referral_provider` | `023` | `04e169c1…` | `0.0` | `0.9000` | `9/10` | Yes (1 Opus 4.7, 42.98s, USD null — pending console) |
-| `pa_t017_t017_o001_p01_new_referral_provider` | `024` | `04e169c1…` | `0.0` | `0.8667` | `13/15` | Yes (1 Opus 4.7, 87.63s, USD null — pending console) |
-| `pa_t018_t018_o001_p01_new_referral_provider` | `025` | `04e169c1…` | `0.0` | `0.8824` | `15/17` | Yes (1 Opus 4.7, 192.57s, USD null — pending console) |
+| `pa_t013_t013_o002_p01_new_referral_provider` | `022` | `04e169c1…` | `0.0` | `0.9231` | `12/13` | Yes (1 Opus 4.7, 62.55s, batch4 reconciled total USD 2.43 w/ 026) |
+| `pa_t014_t014_o001_p01_new_referral_provider` | `023` | `04e169c1…` | `0.0` | `0.9000` | `9/10` | Yes (1 Opus 4.7, 42.98s, batch4 reconciled total USD 2.43 w/ 026) |
+| `pa_t017_t017_o001_p01_new_referral_provider` | `024` | `04e169c1…` | `0.0` | `0.8667` | `13/15` | Yes (1 Opus 4.7, 87.63s, batch4 reconciled total USD 2.43 w/ 026) |
+| `pa_t018_t018_o001_p01_new_referral_provider` | `025` | `04e169c1…` | `0.0` | `0.8824` | `15/17` | Yes (1 Opus 4.7, 192.57s, batch4 reconciled total USD 2.43 w/ 026) |
+| `pa_t023_t023_o003_p01_new_referral_provider` | `028` | `04e169c1…` | `0.0` | `0.8571` | `12/14` | Yes (1 Opus 4.7, 93.29s, USD null — pending console) |
 
 ## Excluded private runs (not in `trials/`)
-- `pa_t008_live_20261226_009` (`pa_t008_t008_o002_p01_new_referral_provider`): agent completed and saved snapshot `7d49d3f8…`; pre-fix guard aborted on `cases=0`. Unmodified official offline deterministic verifier scored **valid FAIL (`0.0`, `1/11`, `0` judge calls)**. Excluded pending maintainer protocol confirmation.
-- `pa_t019_live_20261226_026` (`pa_t019_t019_o001_p01_new_referral_provider`): halted on ChatGPT OAuth usage limit (`NonZeroAgentExitCodeError`, `invalid_oauth_quota_limit`, reset hint `6:28 AM ART`, no retry). Judge invoked once (`63.84s`, `billed USD null`, pending Anthropic console reconciliation). Excluded from `trials/`.
-
-## Remaining unlaunched Batch 4 tasks
-- `pa_t022_live_20261226_027` (`pa_t022_t022_o001_p01_new_referral_provider`)
-- `pa_t023_live_20261226_028` (`pa_t023_t023_o003_p01_new_referral_provider`)
+- `pa_t008_live_20261226_009` (`pa_t008`): offline deterministic re-score valid FAIL (`0.0`, `1/11`, `0` judge calls).
+- `pa_t019_live_20261226_026` (`pa_t019`): ChatGPT OAuth usage limit (`invalid_oauth_quota_limit`, `1` judge call included in batch4 `$2.43`).
+- `pa_t022_live_20261226_027` (`pa_t022`): healthy runtime/MCP (`22` HTTP 200, `0` MCP errors), agent created no case (`cases=0`, snapshot `1bf93277…`, `0` judge calls / USD 0.00; judge-eligible so not deterministically rescorable offline).
 
 ## Cost & privacy
-- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 21 trials: USD 8.054562, not billed).
-- **Judge (`claude-opus-4-7`):** `0` calls on 16/21 published trials (USD 0.00); **1 call on `008`** (reconciled USD **0.70**; separate Haiku validation ~USD 0.01); **1 call each on `022..025`** (4 published) + **`026`** (1 excluded quota-hit) — billed USD **null**, pending Anthropic console reconciliation.
+- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 22 trials: USD 8.456749, not billed).
+- **Judge (`claude-opus-4-7`):** prior reconciled billing **USD 3.13** (`008`: `$0.70`, `022..026` 5 calls: `$2.43`; Haiku validation `$0.01`); **`028` (`pa_t023`)** invoked once (billed USD **null**, pending Anthropic console reconciliation).
 - Portable relative paths only in `result.json`; `validity.json` and raw verifier contexts retained privately.
