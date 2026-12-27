@@ -6,8 +6,8 @@
     "contact": "https://github.com/hgreco85",
     "agent": "hg-closure-codex",
     "model": "openai/gpt-6.1-sol",
-    "notes": "WIP partial evidence checkpoint: 33/75 overall (22/25 Provider, 11/25 UM; 13 PASS, 20 FAIL; overall pass@1=0.393939, mean fractional=0.812957; pa_provider 9/22 pass@1=0.409091; pa_um 4/11 pass@1=0.363636, mean fractional=0.886212). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 13.039593 not billed). Anthropic claude-opus-4-7 judge: console aggregate USD 4.85 as of 10:59 UTC (pre-UM-Batch2); balance USD 0.39 post-UM-Batch3, credited by one-time USD 10.00 top-up to USD 10.39 pre-UM-Batch4 (auto-recharge OFF); UM-004..012 billed USD null pending Anthropic console reconciliation (UM-003 had 0 judge calls / USD 0.00). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_provider pa_t008) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_provider pa_t019) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_provider pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls / USD 0.00); (4) um_t011_live_20261227_002 (pa_um pa_t011) invalid upstream save_auth_header(None) bug -> HTTP 400 on /export (0 judge calls / USD 0.00).",
-    "submitted_at": "2026-12-27T12:34:17Z"
+    "notes": "WIP partial evidence checkpoint: 36/75 overall (22/25 Provider, 14/25 UM; 14 PASS, 22 FAIL; overall pass@1=0.388889, mean fractional=0.814071; pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143, mean fractional=0.873380). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 14.477045 not billed). Anthropic claude-opus-4-7 judge: console aggregate USD 6.04 as of 11:59 UTC (pre-UM-Batch4); balance USD 7.93 pre-UM-Batch5 (following one-time USD 10.00 top-up prior to UM-Batch4; auto-recharge OFF); UM launch(es) [004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015] billed USD null pending Anthropic console reconciliation (UM-003 had 0 judge calls / USD 0.00). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_provider pa_t008) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_provider pa_t019) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_provider pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls / USD 0.00); (4) um_t011_live_20261227_002 (pa_um pa_t011) invalid upstream save_auth_header(None) bug -> HTTP 400 on /export (0 judge calls / USD 0.00).",
+    "submitted_at": "2026-12-27T13:00:35Z"
   },
   "dataset": {
     "version": "chi-bench-v1.0.0",
@@ -20,11 +20,11 @@
   },
   "results": {
     "overall": {
-      "n_trials": 33,
-      "n_tasks": 33,
-      "pass_at_1": 0.393939,
+      "n_trials": 36,
+      "n_tasks": 36,
+      "pass_at_1": 0.388889,
       "mean_cost_usd": 0.0,
-      "mean_walltime_s": 171.136384
+      "mean_walltime_s": 176.46547
     },
     "per_domain": {
       "pa_provider": {
@@ -35,15 +35,15 @@
         "mean_walltime_s": 155.787462
       },
       "pa_um": {
-        "n_trials": 11,
-        "n_tasks": 11,
-        "pass_at_1": 0.363636,
+        "n_trials": 14,
+        "n_tasks": 14,
+        "pass_at_1": 0.357143,
         "mean_cost_usd": 0.0,
-        "mean_walltime_s": 201.834229
+        "mean_walltime_s": 208.959481
       }
     },
     "mean_cost_usd": 0.0,
-    "mean_walltime_s": 171.136384
+    "mean_walltime_s": 176.46547
   },
   "provenance": {
     "chi_bench_git_sha": null,
@@ -52,10 +52,10 @@
     "harness_version": "1.1.0",
     "partial_coverage": {
       "pa_provider": "22/25",
-      "pa_um": "11/25",
-      "overall": "33/75"
+      "pa_um": "14/25",
+      "overall": "36/75"
     },
-    "mean_fractional_reward": 0.812957,
+    "mean_fractional_reward": 0.814071,
     "server_images_used": {
       "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
       "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
@@ -65,12 +65,13 @@
       "um_batch1_t008_001": "sha256:522587dd8c2551dfcb0198fbb93264e6de2339a13ef2eeb901346d701228d6de",
       "um_batch2_004_to_006": "sha256:99bc0cb7e95e9d0cb4b20bf39d1e45d31c9c70869ed0527c6215921819a11296",
       "um_batch3_007_to_009": "sha256:acdbf0a1b95151cb89481d3fe14ee9d859b3893bd5ec4e264025d505c8fc3058",
-      "um_batch4_010_to_012": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04"
+      "um_batch4_010_to_012": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
+      "um_batch5_013_to_015": "sha256:d26f5050694570178a4d86bb3fecb3911a73b96e9e9cf079c660eb8ab2872af9"
     },
     "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
     "dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
     "agent_provider": "chatgpt_oauth_included",
-    "judge_calls_total": 16,
+    "judge_calls_total": 19,
     "judge_invoked_trials": [
       "pa_t012_t012_o001_p01_new_referral_provider",
       "pa_t013_t013_o002_p01_new_referral_provider",
@@ -87,7 +88,10 @@
       "pa_t023_t023_o003_p01_triage_payer",
       "pa_t024_t024_o001_p01_nurse_review_payer",
       "pa_t027_t027_o002_p01_nurse_review_payer",
-      "pa_t028_t028_o001_p01_nurse_review_payer"
+      "pa_t028_t028_o001_p01_nurse_review_payer",
+      "pa_t029_t029_o001_p01_nurse_review_payer",
+      "pa_t030_t030_o002_p01_triage_payer",
+      "pa_t033_t033_o001_p01_triage_payer"
     ],
     "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 8.054562 not billed) + 0 judge calls on 16/21 trials. Reconciled Anthropic billing for 008 (pa_t012): USD 0.70 (Haiku validation ~$0.01 separate). New Batch 4 judge calls (4 published + 1 excluded quota-hit) are null / pending Anthropic console reconciliation.",
     "excluded_private_rescore_pending_protocol": {
@@ -102,13 +106,12 @@
       "note": "Excluded from trials/ until maintainers confirm acceptance of offline deterministic re-scoring for an empty snapshot aborted by a pre-fix wrapper guard."
     },
     "reconciled_judge_cost_usd": {
-      "opus_4_7_console_aggregate_at_1059_utc_usd": 4.85,
-      "post_batch3_console_balance_usd": 0.39,
+      "opus_4_7_console_aggregate_at_1159_utc_usd": 6.04,
       "one_time_top_up_before_batch4_usd": 10.0,
-      "pre_batch4_console_balance_usd": 10.39,
+      "pre_batch5_console_balance_usd": 7.93,
       "separate_haiku_validation_usd": 0.01,
       "auto_top_up_enabled": false,
-      "note": "Aggregate USD 4.85 at 10:59 UTC predates UM-004..006; balance USD 0.39 post-UM-Batch3, credited by one-time USD 10.00 top-up to USD 10.39 pre-UM-Batch4 (auto-recharge OFF); UM-004..012 billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00)."
+      "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00)."
     },
     "unreconciled_judge_cost_launches": [
       "um_t013_live_20261227_004",
@@ -119,7 +122,10 @@
       "um_t023_live_20261227_009",
       "um_t024_live_20261227_010",
       "um_t027_live_20261227_011",
-      "um_t028_live_20261227_012"
+      "um_t028_live_20261227_012",
+      "um_t029_live_20261227_013",
+      "um_t030_live_20261227_014",
+      "um_t033_live_20261227_015"
     ],
     "excluded_invalid_quota_hit_batch4": [
       {
@@ -147,7 +153,7 @@
     },
     "mean_fractional_reward_per_domain": {
       "pa_provider": 0.776329,
-      "pa_um": 0.886212
+      "pa_um": 0.87338
     },
     "per_domain_dataset_content_sha256": {
       "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
