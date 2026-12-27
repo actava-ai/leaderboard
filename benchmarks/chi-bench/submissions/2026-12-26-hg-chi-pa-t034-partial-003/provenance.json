@@ -4,14 +4,14 @@
   "judge_model": "claude-opus-4-7",
   "patient_simulator_model": "claude-sonnet-5",
   "harness_version": "1.1.0",
-  "schema": "hg-chi-pr39-cm002-provenance-v1",
+  "schema": "hg-chi-pr39-cm003-provenance-v1",
   "submission_id": "hg-chi-pa-t034-partial-003",
-  "generated_at_utc": "2026-12-27T20:49:09Z",
+  "generated_at_utc": "2026-12-27T21:50:56Z",
   "partial_coverage": {
     "pa_provider": "22/25",
     "pa_um": "14/25",
-    "cm": "1/25",
-    "overall": "37/75"
+    "cm": "2/25",
+    "overall": "38/75"
   },
   "per_domain_dataset_content_sha256": {
     "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
@@ -27,7 +27,9 @@
     "auto_top_up_enabled": false,
     "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00).",
     "pre_cm002_console_balance_usd": 4.91,
-    "cm001_invalid_delta_usd": 0.82
+    "cm001_invalid_delta_usd": 0.82,
+    "pre_cm003_console_balance_usd": 3.27,
+    "cm002_total_delta_usd": 1.64
   },
   "published_live_trials": [
     {
@@ -881,6 +883,42 @@
       "public_result_sha256": "6a1152767aa1664bc60ee76a0bf599bda4790e52018e1a397c5a2abdbe77a37b",
       "public_trajectory_zst_sha256": "9dd8edaf728845903db0d3ae38b3cd34a1f314d10661aa1024c1c9230b25c1c5",
       "harbor_list_price_equivalent_usd": 0.5970508999999999
+    },
+    {
+      "domain": "cm",
+      "launch_id": "cm_asthma_live_20261227_003",
+      "task_id": "cm_asthma_low_coop_001",
+      "static_case_id": "CM-CASE-CM_ASTHMA_LOW_COOP_001",
+      "trial_name": "cm_asthma_low_coop_001__NU6BrMR",
+      "server_image": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49",
+      "agent_image": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7",
+      "binary_reward": 0.0,
+      "fractional_reward": 0.38461538461538464,
+      "passed_checks": 5,
+      "total_checks": 13,
+      "walltime_s": 521.512197,
+      "simulator_model": "claude-sonnet-5",
+      "simulator_calls_attempted": 10,
+      "simulator_calls_succeeded": 10,
+      "simulator_input_tokens": 54022,
+      "simulator_output_tokens": 739,
+      "simulator_est_official_ref_usd": 0.115434,
+      "simulator_est_conservative_usd": 0.173151,
+      "simulator_api_cost_usd": null,
+      "simulator_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "judge_invoked": true,
+      "judge_calls": 1,
+      "judge_duration_s": 178.6,
+      "judge_total_rubrics": 5,
+      "agent_api_cost_usd": 0.0,
+      "judge_api_cost_usd": null,
+      "judge_cost_reconciliation_status": "pending_anthropic_console_reconciliation",
+      "used_marker_sha256": "79e7471c3def8859457ab77a5a5baa25641dc67c934891a7a8330096e6811284",
+      "snapshot_sha256": "5022b2dcb27b1e1bcdaa325f28d1f74762d3a5c21228a5acb184f04e6e15a33a",
+      "original_result_sha256": "c9d999648098209ec42b4e01057162ac582cd116cf4ea82143f61f741bc50bde",
+      "public_result_sha256": "889d025a23ad2e6a8ac486e9f4917eeb7ab63118b20c2c50a0eb46df89b7d671",
+      "public_trajectory_zst_sha256": "4290848ab2c7f61ffb4126df0608c15d6b542bad3ef2e9961fdf3e50cf4854ca",
+      "harbor_list_price_equivalent_usd": 0.6706864
     }
   ],
   "excluded_private_rescore_pending_protocol": {

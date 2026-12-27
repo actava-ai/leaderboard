@@ -1,8 +1,8 @@
 # HG-Market-System | CHI-Bench WIP partial evidence
 
-**Coverage 37/75 overall (22/25 Provider, 14/25 UM, 1/25 CM); 14 PASS, 23 FAIL; overall pass@1 = 0.378378, mean fractional = 0.802464.** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
+**Coverage 38/75 overall (22/25 Provider, 14/25 UM, 2/25 CM); 14 PASS, 24 FAIL; overall pass@1 = 0.368421, mean fractional = 0.791468.** WIP checkpoint, not a full benchmark score or ranking claim. Please keep unmerged pending expansion or maintainer guidance.
 
-## Included valid live trials (37 × exact 4-file contract)
+## Included valid live trials (38 × exact 4-file contract)
 | Domain | Task | Launch | Server image | Binary | Fractional | Checks | Judge / Sim |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | `pa_provider` | `pa_t034_t034_o002_p01_new_referral_provider` | `003` | `926a8838…` | `1.0` | `1.0000` | `11/11` | No (USD 0) |
@@ -42,6 +42,7 @@
 | `pa_um` | `pa_t030_t030_o002_p01_triage_payer` | `UM-014` | `d26f5050…` | `0.0` | `0.5758` | `19/33` | Yes (1 Opus 4.7, 102.31s) |
 | `pa_um` | `pa_t033_t033_o001_p01_triage_payer` | `UM-015` | `d26f5050…` | `0.0` | `0.9032` | `28/31` | Yes (1 Opus 4.7, 126.7s) |
 | `cm` | `cm_anorexia_hard_refuses_001` | `CM-002` | `604ca35c…` | `0.0` | `0.3846` | `5/13` | Yes (1 Opus 4.7, 177.01s, +Sim Sonnet 5 10t, USD null pending console) |
+| `cm` | `cm_asthma_low_coop_001` | `CM-003` | `604ca35c…` | `0.0` | `0.3846` | `5/13` | Yes (1 Opus 4.7, 178.6s, +Sim Sonnet 5 10t, USD null pending console) |
 
 ## Excluded private runs (not in `trials/`)
 - `pa_t008_live_20261226_009` (`pa_provider` `pa_t008`): offline deterministic re-score valid FAIL (`0.0`, `1/11`, `0` judge calls).
@@ -51,7 +52,7 @@
 - `cm_afib_live_20261227_001` (`cm` `cm_afib_moderate_anxious_001`): ChatGPT OAuth usage limit (`invalid_oauth_quota_limit`, `0` sim calls, `1` judge call USD 0.82).
 
 ## Cost & privacy
-- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 37 valid trials: USD 15.074096, not billed).
-- **Simulator (CM002 `claude-sonnet-5`):** `10/30` turns, official ref est USD `0.117382`, conservative local est USD `0.176073`, billed USD null pending console.
-- **Judge (`claude-opus-4-7`):** pre-CM002 balance **USD 4.91** (`16:36 ART`, auto-recharge OFF; CM001 delta USD 0.82); billed USD null pending console reconciliation.
+- **Agent (`hg-closure-codex`, `openai/gpt-6.1-sol` HIGH):** included ChatGPT OAuth, **USD 0.00 API billed** (Harbor list-price equiv across 38 valid trials: USD 15.744782, not billed).
+- **Simulator (CM003 `claude-sonnet-5`):** `10/20` turns, official ref est USD `0.115434`, conservative local est USD `0.173151`, billed USD null pending console.
+- **Judge (`claude-opus-4-7`):** pre-CM003 balance **USD 3.27** (auto-recharge OFF; CM002 total delta USD 1.64, CM001 invalid delta USD 0.82); billed USD null pending console reconciliation.
 - Portable relative paths only in `result.json`; `validity.json` and raw verifier contexts retained privately.

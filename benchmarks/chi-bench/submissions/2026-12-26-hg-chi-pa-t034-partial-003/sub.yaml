@@ -5,20 +5,21 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 37/75 overall (22/25 Provider, 14/25 UM,
-    1/25 CM; 14 PASS, 23 FAIL; overall pass@1=0.378378, mean fractional=0.802464;
-    pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/1 pass@1=0.000000,
+  notes: 'WIP partial evidence checkpoint: 38/75 overall (22/25 Provider, 14/25 UM,
+    2/25 CM; 14 PASS, 24 FAIL; overall pass@1=0.368421, mean fractional=0.791468;
+    pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/2 pass@1=0.000000,
     mean fractional=0.384615). Not a complete benchmark or leaderboard ranking claim;
     please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH
-    via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.074096
-    not billed). Anthropic balance USD 4.91 observed pre-CM002 (16:36 ART, auto-recharge
-    OFF; CM001 delta USD 0.82). CM002 uses official claude-sonnet-5 patient simulator
-    (10/30 turns, official ref est USD 0.117382, conservative local est USD 0.176073)
-    and claude-opus-4-7 judge (max 1 post-stop); actual billed Anthropic USD null
-    pending console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009
-    offline FAIL 1/11; (2) pa_t019_live_20261226_026 OAuth quota hit; (3) pa_t022_live_20261226_027
-    cases=0; (4) um_t011_live_20261227_002 upstream save_auth_header(None) HTTP 400;
-    (5) cm_afib_live_20261227_001 OAuth quota hit (invalid, 1 judge call USD 0.82).'
+    via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.744782
+    not billed). Anthropic balance USD 3.27 observed pre-CM003 (auto-recharge OFF;
+    CM002 total delta USD 1.64, CM001 invalid delta USD 0.82). CM003 uses official
+    claude-sonnet-5 patient simulator (10/20 turns, official ref est USD 0.115434,
+    conservative local est USD 0.173151) and claude-opus-4-7 judge (max 1 post-stop);
+    actual billed Anthropic USD null pending console reconciliation. Excluded private
+    runs (not in trials/): (1) pa_t008_live_20261226_009 offline FAIL 1/11; (2) pa_t019_live_20261226_026
+    OAuth quota hit; (3) pa_t022_live_20261226_027 cases=0; (4) um_t011_live_20261227_002
+    upstream save_auth_header(None) HTTP 400; (5) cm_afib_live_20261227_001 OAuth
+    quota hit (invalid, 1 judge call USD 0.82).'
 run:
   environment: docker
   n_attempts: 1

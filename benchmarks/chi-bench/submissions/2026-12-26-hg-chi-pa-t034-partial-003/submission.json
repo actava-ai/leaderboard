@@ -6,8 +6,8 @@
     "contact": "https://github.com/hgreco85",
     "agent": "hg-closure-codex",
     "model": "openai/gpt-6.1-sol",
-    "notes": "WIP partial evidence checkpoint: 37/75 overall (22/25 Provider, 14/25 UM, 1/25 CM; 14 PASS, 23 FAIL; overall pass@1=0.378378, mean fractional=0.802464; pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/1 pass@1=0.000000, mean fractional=0.384615). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.074096 not billed). Anthropic balance USD 4.91 observed pre-CM002 (16:36 ART, auto-recharge OFF; CM001 delta USD 0.82). CM002 uses official claude-sonnet-5 patient simulator (10/30 turns, official ref est USD 0.117382, conservative local est USD 0.176073) and claude-opus-4-7 judge (max 1 post-stop); actual billed Anthropic USD null pending console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 offline FAIL 1/11; (2) pa_t019_live_20261226_026 OAuth quota hit; (3) pa_t022_live_20261226_027 cases=0; (4) um_t011_live_20261227_002 upstream save_auth_header(None) HTTP 400; (5) cm_afib_live_20261227_001 OAuth quota hit (invalid, 1 judge call USD 0.82).",
-    "submitted_at": "2026-12-27T20:49:09Z"
+    "notes": "WIP partial evidence checkpoint: 38/75 overall (22/25 Provider, 14/25 UM, 2/25 CM; 14 PASS, 24 FAIL; overall pass@1=0.368421, mean fractional=0.791468; pa_provider 9/22 pass@1=0.409091; pa_um 5/14 pass@1=0.357143; cm 0/2 pass@1=0.000000, mean fractional=0.384615). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 15.744782 not billed). Anthropic balance USD 3.27 observed pre-CM003 (auto-recharge OFF; CM002 total delta USD 1.64, CM001 invalid delta USD 0.82). CM003 uses official claude-sonnet-5 patient simulator (10/20 turns, official ref est USD 0.115434, conservative local est USD 0.173151) and claude-opus-4-7 judge (max 1 post-stop); actual billed Anthropic USD null pending console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 offline FAIL 1/11; (2) pa_t019_live_20261226_026 OAuth quota hit; (3) pa_t022_live_20261226_027 cases=0; (4) um_t011_live_20261227_002 upstream save_auth_header(None) HTTP 400; (5) cm_afib_live_20261227_001 OAuth quota hit (invalid, 1 judge call USD 0.82).",
+    "submitted_at": "2026-12-27T21:50:56Z"
   },
   "dataset": {
     "version": "chi-bench-v1.0.0",
@@ -21,11 +21,11 @@
   },
   "results": {
     "overall": {
-      "n_trials": 37,
-      "n_tasks": 37,
-      "pass_at_1": 0.378378,
+      "n_trials": 38,
+      "n_tasks": 38,
+      "pass_at_1": 0.368421,
       "mean_cost_usd": 0.0,
-      "mean_walltime_s": 183.323004
+      "mean_walltime_s": 192.22272
     },
     "per_domain": {
       "pa_provider": {
@@ -43,15 +43,15 @@
         "mean_walltime_s": 208.959481
       },
       "cm": {
-        "n_trials": 1,
-        "n_tasks": 1,
+        "n_trials": 2,
+        "n_tasks": 2,
         "pass_at_1": 0.0,
         "mean_cost_usd": 0.0,
-        "mean_walltime_s": 430.194253
+        "mean_walltime_s": 475.853225
       }
     },
     "mean_cost_usd": 0.0,
-    "mean_walltime_s": 183.323004
+    "mean_walltime_s": 192.22272
   },
   "provenance": {
     "chi_bench_git_sha": null,
@@ -61,10 +61,10 @@
     "partial_coverage": {
       "pa_provider": "22/25",
       "pa_um": "14/25",
-      "cm": "1/25",
-      "overall": "37/75"
+      "cm": "2/25",
+      "overall": "38/75"
     },
-    "mean_fractional_reward": 0.802464,
+    "mean_fractional_reward": 0.791468,
     "server_images_used": {
       "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
       "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
@@ -76,12 +76,13 @@
       "um_batch3_007_to_009": "sha256:acdbf0a1b95151cb89481d3fe14ee9d859b3893bd5ec4e264025d505c8fc3058",
       "um_batch4_010_to_012": "sha256:3210f549e143ce70e96f5cb0b4de4923a82780b70e8bcddd9b220f04e74e2c04",
       "um_batch5_013_to_015": "sha256:d26f5050694570178a4d86bb3fecb3911a73b96e9e9cf079c660eb8ab2872af9",
-      "cm_pilot_002": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49"
+      "cm_pilot_002": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49",
+      "cm_pilot_003": "sha256:604ca35c2df089d1586a4dba181528bdef995a706f36be0fb6d3431fe95bdd49"
     },
     "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
     "dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
     "agent_provider": "chatgpt_oauth_included",
-    "judge_calls_total": 20,
+    "judge_calls_total": 21,
     "judge_invoked_trials": [
       "pa_t012_t012_o001_p01_new_referral_provider",
       "pa_t013_t013_o002_p01_new_referral_provider",
@@ -102,7 +103,8 @@
       "pa_t029_t029_o001_p01_nurse_review_payer",
       "pa_t030_t030_o002_p01_triage_payer",
       "pa_t033_t033_o001_p01_triage_payer",
-      "cm_anorexia_hard_refuses_001"
+      "cm_anorexia_hard_refuses_001",
+      "cm_asthma_low_coop_001"
     ],
     "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 8.054562 not billed) + 0 judge calls on 16/21 trials. Reconciled Anthropic billing for 008 (pa_t012): USD 0.70 (Haiku validation ~$0.01 separate). New Batch 4 judge calls (4 published + 1 excluded quota-hit) are null / pending Anthropic console reconciliation.",
     "excluded_private_rescore_pending_protocol": {
@@ -124,7 +126,9 @@
       "auto_top_up_enabled": false,
       "note": "Aggregate USD 6.04 at 11:59 UTC predates UM-010..012; balance USD 7.93 verified pre-UM-Batch5 (after prior one-time USD 10.00 top-up, auto-recharge OFF); UM-004..012 and invoked UM5 launches billed USD null pending console detail; UM-003 had 0 judge calls (USD 0.00).",
       "pre_cm002_console_balance_usd": 4.91,
-      "cm001_invalid_delta_usd": 0.82
+      "cm001_invalid_delta_usd": 0.82,
+      "pre_cm003_console_balance_usd": 3.27,
+      "cm002_total_delta_usd": 1.64
     },
     "unreconciled_judge_cost_launches": [
       "um_t013_live_20261227_004",
@@ -188,7 +192,8 @@
     },
     "agent_images_used": {
       "default_provider_um": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
-      "cm_pilot_002": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7"
+      "cm_pilot_002": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7",
+      "cm_pilot_003": "sha256:edf33b3dd37ca556f773da23bace8fdb0e628138ab5ad9def14802055c65f3f7"
     },
     "patient_simulator_runs": [
       {
@@ -198,6 +203,16 @@
         "calls_succeeded": 10,
         "est_official_ref_usd": 0.117382,
         "est_conservative_usd": 0.176073,
+        "actual_api_cost_usd": null,
+        "reconciliation_status": "pending_anthropic_console_reconciliation"
+      },
+      {
+        "launch_id": "cm_asthma_live_20261227_003",
+        "model": "claude-sonnet-5",
+        "calls_attempted": 10,
+        "calls_succeeded": 10,
+        "est_official_ref_usd": 0.115434,
+        "est_conservative_usd": 0.173151,
         "actual_api_cost_usd": null,
         "reconciliation_status": "pending_anthropic_console_reconciliation"
       }
