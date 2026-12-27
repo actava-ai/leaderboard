@@ -5,18 +5,22 @@ submission:
   contact: https://github.com/hgreco85
   agent: hg-closure-codex
   model: openai/gpt-6.1-sol
-  notes: 'WIP partial evidence checkpoint: 22/25 Provider tasks, 22/75 overall (9
-    PASS, 13 FAIL; pass@1=0.409091, mean fractional=0.776329). Not a complete benchmark
-    or leaderboard ranking claim; please keep unmerged pending expansion or maintainer
+  notes: 'WIP partial evidence checkpoint: 23/75 overall (22/25 Provider, 1/25 UM;
+    10 PASS, 13 FAIL; overall pass@1=0.434783, mean fractional=0.786054; pa_provider
+    9/22 pass@1=0.409091; pa_um 1/1 pass@1=1.000000). Not a complete benchmark or
+    leaderboard ranking claim; please keep unmerged pending expansion or maintainer
     guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price
-    equiv USD 8.456749 not billed). Anthropic claude-opus-4-7 judge: prior reconciled
-    billing USD 3.13 (008=$0.70, batch4 022..026 5 calls=$2.43; separate Haiku validation
-    ~$0.01); 028 (pa_t023) invoked once (93.29s, billed USD null, pending Anthropic
-    console reconciliation). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009
-    (pa_t008) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026
-    (pa_t019) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027
-    (pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls /
-    USD 0.00; judge-eligible so not deterministically rescorable offline).'
+    equiv USD 8.877761 not billed). Anthropic claude-opus-4-7 judge: prior reconciled
+    billing USD 3.13 (008=$0.70, batch4 022..026 5 calls=$2.43; Haiku validation ~$0.01);
+    latest unreconciled 1-call launches: pa_t023_live_20261226_028 (93.29s) and um_t008_live_20261227_001
+    (50.77s) — billed USD null pending Anthropic console reconciliation. Excluded
+    private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_t008 provider)
+    offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_t019
+    provider) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027
+    (pa_t022 provider) healthy runtime/MCP, agent created no case (cases=0, 0 judge
+    calls / USD 0.00); (4) um_t011_live_20261227_002 (pa_t011 UM) invalid infra error
+    AddTestsDirError HTTP 400 on /export after healthy MCP session (0 judge calls
+    / USD 0.00; batch halted fail-closed, um_t012_live_20261227_003 unlaunched).'
 run:
   environment: docker
   n_attempts: 1
@@ -24,9 +28,10 @@ run:
   max_retries: 0
 dataset:
   version: chi-bench-v1.0.0
-  content_sha256: c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a
+  content_sha256: 7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0
   domains:
   - pa_provider
+  - pa_um
 paths:
   data_root: data
   output_root: logs/submissions/hg-chi-pa-t034-partial-003

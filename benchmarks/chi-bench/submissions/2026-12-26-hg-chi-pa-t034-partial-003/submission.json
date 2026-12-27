@@ -6,24 +6,25 @@
     "contact": "https://github.com/hgreco85",
     "agent": "hg-closure-codex",
     "model": "openai/gpt-6.1-sol",
-    "notes": "WIP partial evidence checkpoint: 22/25 Provider tasks, 22/75 overall (9 PASS, 13 FAIL; pass@1=0.409091, mean fractional=0.776329). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 8.456749 not billed). Anthropic claude-opus-4-7 judge: prior reconciled billing USD 3.13 (008=$0.70, batch4 022..026 5 calls=$2.43; separate Haiku validation ~$0.01); 028 (pa_t023) invoked once (93.29s, billed USD null, pending Anthropic console reconciliation). Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_t008) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_t019) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_t022) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls / USD 0.00; judge-eligible so not deterministically rescorable offline).",
-    "submitted_at": "2026-12-27T09:52:51Z"
+    "notes": "WIP partial evidence checkpoint: 23/75 overall (22/25 Provider, 1/25 UM; 10 PASS, 13 FAIL; overall pass@1=0.434783, mean fractional=0.786054; pa_provider 9/22 pass@1=0.409091; pa_um 1/1 pass@1=1.000000). Not a complete benchmark or leaderboard ranking claim; please keep unmerged pending expansion or maintainer guidance. GPT-6.1-sol HIGH via included OAuth (agent API USD 0.00; Harbor list-price equiv USD 8.877761 not billed). Anthropic claude-opus-4-7 judge: prior reconciled billing USD 3.13 (008=$0.70, batch4 022..026 5 calls=$2.43; Haiku validation ~$0.01); latest unreconciled 1-call launches: pa_t023_live_20261226_028 (93.29s) and um_t008_live_20261227_001 (50.77s) \u2014 billed USD null pending Anthropic console reconciliation. Excluded private runs (not in trials/): (1) pa_t008_live_20261226_009 (pa_t008 provider) offline deterministic FAIL 0.0 (1/11); (2) pa_t019_live_20261226_026 (pa_t019 provider) OAuth quota hit (invalid, 1 judge call); (3) pa_t022_live_20261226_027 (pa_t022 provider) healthy runtime/MCP, agent created no case (cases=0, 0 judge calls / USD 0.00); (4) um_t011_live_20261227_002 (pa_t011 UM) invalid infra error AddTestsDirError HTTP 400 on /export after healthy MCP session (0 judge calls / USD 0.00; batch halted fail-closed, um_t012_live_20261227_003 unlaunched).",
+    "submitted_at": "2026-12-27T10:33:55Z"
   },
   "dataset": {
     "version": "chi-bench-v1.0.0",
-    "content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+    "content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
     "domains": [
-      "pa_provider"
+      "pa_provider",
+      "pa_um"
     ],
     "name": "chi-bench"
   },
   "results": {
     "overall": {
-      "n_trials": 22,
-      "n_tasks": 22,
-      "pass_at_1": 0.409091,
+      "n_trials": 23,
+      "n_tasks": 23,
+      "pass_at_1": 0.434783,
       "mean_cost_usd": 0.0,
-      "mean_walltime_s": 155.787462
+      "mean_walltime_s": 157.572473
     },
     "per_domain": {
       "pa_provider": {
@@ -32,10 +33,17 @@
         "pass_at_1": 0.409091,
         "mean_cost_usd": 0.0,
         "mean_walltime_s": 155.787462
+      },
+      "pa_um": {
+        "n_trials": 1,
+        "n_tasks": 1,
+        "pass_at_1": 1.0,
+        "mean_cost_usd": 0.0,
+        "mean_walltime_s": 196.842723
       }
     },
     "mean_cost_usd": 0.0,
-    "mean_walltime_s": 155.787462
+    "mean_walltime_s": 157.572473
   },
   "provenance": {
     "chi_bench_git_sha": null,
@@ -44,27 +52,30 @@
     "harness_version": "1.1.0",
     "partial_coverage": {
       "pa_provider": "22/25",
-      "overall": "22/75"
+      "pa_um": "1/25",
+      "overall": "23/75"
     },
-    "mean_fractional_reward": 0.776329,
+    "mean_fractional_reward": 0.786054,
     "server_images_used": {
       "pa_t034_003": "sha256:926a88389a7ad040dd924f74762f13dc81cee5f9fd54b3205b8d5e1d6bc97b4e",
       "pa_t011_005_pa_t015_006_pa_t016_007": "sha256:435e8d29d4c211745bb18f7d111cd99c94dc855535e652cf516cdfc55c2d4a34",
       "pa_t012_008": "sha256:557e189ca17a98adc1792d388cd109cf5d0df03fe55c2d614040b55a9d982c6b",
       "batch3_010_to_021": "sha256:12fcdbcc81bd45be1e9d46eda18d26130132941d0ac3e353940bceafaa4de230",
-      "batch4_022_to_025": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093"
+      "batch4_022_to_025": "sha256:04e169c1f5ab4ae7884516dc0d9cebfd5075b34e5167a1d54e271c276adc1093",
+      "um_batch1_t008_001": "sha256:522587dd8c2551dfcb0198fbb93264e6de2339a13ef2eeb901346d701228d6de"
     },
     "agent_image": "sha256:e06cf5812d38b5441b4eeaf2a54323b1842de45c96052a711d3f34f7ed256746",
-    "dataset_content_sha256": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+    "dataset_content_sha256": "7e0b32d5eaadc4c7471b5a193e88153fee30fc9820186aaf9222baaa1bd11eb0",
     "agent_provider": "chatgpt_oauth_included",
-    "judge_calls_total": 6,
+    "judge_calls_total": 7,
     "judge_invoked_trials": [
       "pa_t012_t012_o001_p01_new_referral_provider",
       "pa_t013_t013_o002_p01_new_referral_provider",
       "pa_t014_t014_o001_p01_new_referral_provider",
       "pa_t017_t017_o001_p01_new_referral_provider",
       "pa_t018_t018_o001_p01_new_referral_provider",
-      "pa_t023_t023_o003_p01_new_referral_provider"
+      "pa_t023_t023_o003_p01_new_referral_provider",
+      "pa_t008_t008_o002_p01_mdreview_payer"
     ],
     "cost_basis": "mean_cost_usd=0.0 reflects agent API cost USD 0.00 (included ChatGPT OAuth; Harbor list-price equiv USD 8.054562 not billed) + 0 judge calls on 16/21 trials. Reconciled Anthropic billing for 008 (pa_t012): USD 0.70 (Haiku validation ~$0.01 separate). New Batch 4 judge calls (4 published + 1 excluded quota-hit) are null / pending Anthropic console reconciliation.",
     "excluded_private_rescore_pending_protocol": {
@@ -87,7 +98,8 @@
       "auto_top_up_enabled": false
     },
     "unreconciled_judge_cost_launches": [
-      "pa_t023_live_20261226_028"
+      "pa_t023_live_20261226_028",
+      "um_t008_live_20261227_001"
     ],
     "excluded_invalid_quota_hit_batch4": [
       {
@@ -112,6 +124,26 @@
       "judge_calls": 0,
       "judge_api_cost_usd": 0.0,
       "note": "Healthy runtime/MCP (22 HTTP 200, 0 MCP errors); agent created no case (cases=0). Judge-eligible so official verifier invokes WorkspaceJudge even on empty snapshot (blocked under freeze offline)."
+    },
+    "mean_fractional_reward_per_domain": {
+      "pa_provider": 0.776329,
+      "pa_um": 1.0
+    },
+    "per_domain_dataset_content_sha256": {
+      "pa_provider": "c981c3b610a9d89a583249b5191727f3f2538f3b9ac3fd076c890af5bface83a",
+      "pa_um": "e38e06f89a068100fb073332bbdf09ded869082384ab517f47077a2bb97f1b53"
+    },
+    "excluded_um_batch1_002_export_400": {
+      "launch_id": "um_t011_live_20261227_002",
+      "task_id": "pa_t011_t011_o003_p01_intake_payer",
+      "static_case_id": "CASE-6B9F238D",
+      "status": "invalid_export_http_400_add_tests_dir_error",
+      "exception_type": "AddTestsDirError",
+      "judge_calls": 0,
+      "judge_api_cost_usd": 0.0,
+      "agent_api_cost_usd": 0.0,
+      "agent_harbor_list_price_equiv_usd": 0.30856249999999996,
+      "note": "MCP session healthy (all /mcp calls HTTP 200/202, clean DELETE /mcp 200); /export returned HTTP 400 Bad Request inside begin_verification(). Batch halted fail-closed; um_t012_live_20261227_003 remains unlaunched."
     }
   }
 }
